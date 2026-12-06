@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T08:39:22.083Z",
+  "lastUpdated": "2026-12-06T21:03:18.552Z",
   "shelters": {
     "marathon": [
       {
@@ -40,7 +40,7 @@
         "breed": "Domestic Shorthair",
         "age": "5 mos",
         "gender": "Female",
-        "bio": "Hiya, I'm Sandstone! I'm a sweet petite lady that is here at HSMC looking for my new home! I'd be a wonderful fit in a home with other cats so the more the merrier! I'm playful, adorable and ready to be YOURS! Come meet me soon! Less",
+        "bio": "Hiya, I'm Sandstone! I'm a sweet petite lady that is here at HSMC looking for my new home! I'd be a wonderful fit in a home with other cats so the more the merrier! I'm playful, adorable and ready to be YOURS! Come meet me soon!",
         "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1351391064",
         "url": "https://www.adoptapet.com/pet/49979996-wausau-wisconsin-cat",
         "firstSeen": "2026-11-12T20:37:35.745Z"
@@ -51,7 +51,7 @@
         "breed": "Domestic Shorthair",
         "age": "4 mos",
         "gender": "Female",
-        "bio": "Hi there, I'm Foothill! I'm a fun loving feline that is here at HSMC looking for a new home. I'm super playful, active and oh so sweet! I'd be a great fit in just about any home so come visit me soon!* Foothill is currently being fostered at the Starry Night Cat Cafe in Stevens Point. For more information on meeting with Foothill please visit https://www.starrynightcatcafe.com/visit",
+        "bio": "Hi there, I'm Foothill! I'm a fun loving feline that is here at HSMC looking for a new home. I'm super playful, active and oh so sweet! I'd be a great fit in just about any home so come visit me soon!* Foothill is currently being fostered at the Starry Night Cat Cafe in Stevens Point. For more information on meeting with Foothill please visit https://www.starrynightcatcafe.com/visitLess",
         "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1347725267",
         "url": "https://www.adoptapet.com/pet/49812136-wausau-wisconsin-cat",
         "firstSeen": "2026-10-29T06:51:27.635Z"
@@ -68,15 +68,15 @@
         "firstSeen": "2026-10-15T05:42:57.785Z"
       },
       {
-        "name": "BB",
+        "name": "Lava Lamp",
         "species": "Cat",
         "breed": "Domestic Shorthair",
-        "age": "6 mos",
+        "age": "3 mos",
         "gender": "Female",
-        "bio": "BB here! Are you looking for a playful yet affectionate feline? Well, that could be ME! I'd be a great fit in a home with other cats as I just love a feline companion! I'm active, playful and ready to be YOURS! Come visit me soon! Less",
-        "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1354491097",
-        "url": "https://www.adoptapet.com/pet/50120541-wausau-wisconsin-cat",
-        "firstSeen": "2026-11-24T22:53:21.370Z"
+        "bio": "Hey there, I'm Lava Lamp! I'm ready to mesmerize my new family with how adorable and sweet I am! I'm a playful guy that loves to run around, play with toys and goof around with other cats! I'd be a purrfect fit in just about any home! Come visit me soon! Less",
+        "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1354209355",
+        "url": "https://www.adoptapet.com/pet/50109102-wausau-wisconsin-cat",
+        "firstSeen": "2026-11-24T00:33:26.340Z"
       },
       {
         "name": "Wig",
@@ -90,17 +90,6 @@
         "firstSeen": "2026-10-27T06:05:53.056Z"
       },
       {
-        "name": "Lava Lamp",
-        "species": "Cat",
-        "breed": "Domestic Shorthair",
-        "age": "3 mos",
-        "gender": "Female",
-        "bio": "Hey there, I'm Lava Lamp! I'm ready to mesmerize my new family with how adorable and sweet I am! I'm a playful guy that loves to run around, play with toys and goof around with other cats! I'd be a purrfect fit in just about any home! Come visit me soon!",
-        "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1354209355",
-        "url": "https://www.adoptapet.com/pet/50109102-wausau-wisconsin-cat",
-        "firstSeen": "2026-11-24T00:33:26.340Z"
-      },
-      {
         "name": "Onyx *Barn Cat*",
         "species": "Cat",
         "breed": "Domestic Shorthair",
@@ -110,6 +99,17 @@
         "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1354259384",
         "url": "https://www.adoptapet.com/pet/50111417-wausau-wisconsin-cat",
         "firstSeen": "2026-11-24T00:33:26.340Z"
+      },
+      {
+        "name": "BB",
+        "species": "Cat",
+        "breed": "Domestic Shorthair",
+        "age": "6 mos",
+        "gender": "Female",
+        "bio": "BB here! Are you looking for a playful yet affectionate feline? Well, that could be ME! I'd be a great fit in a home with other cats as I just love a feline companion! I'm active, playful and ready to be YOURS! Come visit me soon!",
+        "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1354491097",
+        "url": "https://www.adoptapet.com/pet/50120541-wausau-wisconsin-cat",
+        "firstSeen": "2026-11-24T22:53:21.370Z"
       },
       {
         "name": "Creparie",
@@ -137,9 +137,9 @@
         "name": "Camille",
         "species": "Dog",
         "breed": "American Pit Bull Terrier",
-        "age": "6 yrs 8 mos",
+        "age": "",
         "gender": "Female",
-        "bio": "Do you ever feel just a little out of place? Like everyone else has it figured out, except you? My name is Camille and I've struggled to feel like all four paws are on the ground since being juggled between a few homes and finding myself at the shelter. I'm a smart and affectionate girl who LOVES to play and can't get enough of the sun in my face and fresh air through my fur. I'm 100% housebroken, know a ton of tricks and have the best smile. I love people of all shapes and sizes but would need to be the only pet in your home. I also have some dietary restrictions that my staff can tell you more about. I hope you feel like home. Less",
+        "bio": "Camille is an American Pit Bull Terrier dog.",
         "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1356958922",
         "url": "https://www.adoptapet.com/pet/50217555-wausau-wisconsin-american-pit-bull-terrier-mix",
         "firstSeen": "2026-12-05T08:53:20.890Z"
@@ -150,7 +150,7 @@
         "breed": "Domestic Longhair",
         "age": "7 yrs 3 mos",
         "gender": "Female",
-        "bio": "Hey there, I'm Smoky! Are you looking for a fantastically fluffy feline? Well, that's me! I'm a great cat that is very outgoing, loving and oh so soft! If I could be the purrfect cat for you come visit me soon!* Smoky is currently being fostered at the Starry Night Cat Cafe in Stevens Point. For more information on meeting with Smoky please visit https://www.starrynightcatcafe.com/visit",
+        "bio": "Hey there, I'm Smoky! Are you looking for a fantastically fluffy feline? Well, that's me! I'm a great cat that is very outgoing, loving and oh so soft! If I could be the purrfect cat for you come visit me soon!* Smoky is currently being fostered at the Starry Night Cat Cafe in Stevens Point. For more information on meeting with Smoky please visit https://www.starrynightcatcafe.com/visitLess",
         "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1330709151",
         "url": "https://www.adoptapet.com/pet/49105538-wausau-wisconsin-cat",
         "firstSeen": "2026-08-24T02:23:45.598Z"
@@ -161,7 +161,7 @@
         "breed": "Siamese",
         "age": "4 yrs 9 mos",
         "gender": "Female",
-        "bio": "Hi there, I'm Pika! I'm an absolutely gorgeous feline here at HSMC looking for a new place to call home. I'm looking for a family that only wants one cat, as I'm not willing to share any attention with anyone else! Other than that, I'm pretty, friendly and outgoing. I have the cutest little short tail, and let's be honest I'm the cutest thing ever! Come visit me soon at Animal House Pet Care in Kronenwetter. Less",
+        "bio": "Hi there, I'm Pika! I'm an absolutely gorgeous feline here at HSMC looking for a new place to call home. I'm looking for a family that only wants one cat, as I'm not willing to share any attention with anyone else! Other than that, I'm pretty, friendly and outgoing. I have the cutest little short tail, and let's be honest I'm the cutest thing ever! Come visit me soon at Animal House Pet Care in Kronenwetter.",
         "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/686247376",
         "url": "https://www.adoptapet.com/pet/37201046-wausau-wisconsin-cat",
         "firstSeen": "2026-10-02T06:50:28.912Z"
@@ -172,7 +172,7 @@
         "breed": "Domestic Shorthair",
         "age": "1 yr 4 mos",
         "gender": "Female",
-        "bio": "Vulpix, I choose YOU! Yes, I'm Vulpix and I'm ready for my new trainer to come find me. I'm a great girl that loves attention, exploring, snuggling and just being around people! I came to HSMC as a stray but I'm ready to commit to a new forever. If you think a gorgeous girl like me could be the one for you come visit me today! Less",
+        "bio": "Vulpix, I choose YOU! Yes, I'm Vulpix and I'm ready for my new trainer to come find me. I'm a great girl that loves attention, exploring, snuggling and just being around people! I came to HSMC as a stray but I'm ready to commit to a new forever. If you think a gorgeous girl like me could be the one for you come visit me today!",
         "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1337973309",
         "url": "https://www.adoptapet.com/pet/48643979-wausau-wisconsin-cat",
         "firstSeen": "2026-07-12T04:27:42.260Z"
@@ -183,7 +183,7 @@
         "breed": "Domestic Shorthair",
         "age": "1 yr 3 mos",
         "gender": "Female",
-        "bio": "Hi! I'm Kimmi Kae and I'm so excited to meet you! Are you going to adopt me? I'm a totally purrfect feline that loves to play, snuggle and I even love other cats! Doesn't that just make you think I'm purrfect? Well, it's settled you need to come adopt me! See you soon!* Kimmi Kae is currently being fostered at the Starry Night Cat Cafe in Stevens Point. For more information on meeting with Kimmi Kae please visit https://www.starrynightcatcafe.com/visit",
+        "bio": "Hi! I'm Kimmi Kae and I'm so excited to meet you! Are you going to adopt me? I'm a totally purrfect feline that loves to play, snuggle and I even love other cats! Doesn't that just make you think I'm purrfect? Well, it's settled you need to come adopt me! See you soon!* Kimmi Kae is currently being fostered at the Starry Night Cat Cafe in Stevens Point. For more information on meeting with Kimmi Kae please visit https://www.starrynightcatcafe.com/visitLess",
         "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1344259277",
         "url": "https://www.adoptapet.com/pet/48887715-wausau-wisconsin-cat",
         "firstSeen": "2026-08-03T15:41:05.899Z"
@@ -194,7 +194,7 @@
         "breed": "Domestic Shorthair",
         "age": "4 yrs",
         "gender": "Female",
-        "bio": "Hi there, I'm Artemis! I'm a sweet cat that is hoping to be adopted ASAP! I'm great with other cats and would be a purrfect fit in any home! Come visit me soon! Less",
+        "bio": "Hi there, I'm Artemis! I'm a sweet cat that is hoping to be adopted ASAP! I'm great with other cats and would be a purrfect fit in any home! Come visit me soon!",
         "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1351413155",
         "url": "https://www.adoptapet.com/pet/49696340-wausau-wisconsin-cat",
         "firstSeen": "2026-11-12T20:37:35.745Z"
@@ -205,7 +205,7 @@
         "breed": "Domestic Shorthair",
         "age": "3 mos",
         "gender": "Female",
-        "bio": "Hi there, I'm Arwen! I'm a sweet little lady that is here looking for my new family! I'm super spunky, energetic and brave so I'm ready to take on the world of being adopted! I'd be great in a home with other cats and kids so you better come adopt me soon!",
+        "bio": "Hi there, I'm Arwen! I'm a sweet little lady that is here looking for my new family! I'm super spunky, energetic and brave so I'm ready to take on the world of being adopted! I'd be great in a home with other cats and kids so you better come adopt me soon! Less",
         "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1351391054",
         "url": "https://www.adoptapet.com/pet/49979998-wausau-wisconsin-cat",
         "firstSeen": "2026-11-12T20:37:35.745Z"
@@ -216,7 +216,7 @@
         "breed": "Rat",
         "age": "2 yrs",
         "gender": "Male",
-        "bio": "Pleased to meet you! My name is Montgomery and I'm looking for a new place to park my cage. I'm a friendly, portly fellow who enjoys being handled and would love to find a home with children and lots of attention to share. Rats are smart and make great pets, come see for yourself! Less",
+        "bio": "Pleased to meet you! My name is Montgomery and I'm looking for a new place to park my cage. I'm a friendly, portly fellow who enjoys being handled and would love to find a home with children and lots of attention to share. Rats are smart and make great pets, come see for yourself!",
         "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1352410458",
         "url": "https://www.adoptapet.com/pet/50034039-wausau-wisconsin-rat",
         "firstSeen": "2026-11-17T08:55:36.661Z"
@@ -238,7 +238,7 @@
         "breed": "American Pit Bull Terrier",
         "age": "4 yrs 5 mos",
         "gender": "Female",
-        "bio": "Have you ever seen such a beautiful smile? My name is Koko and I'm feeling good and ready to find love. I came to the shelter in need of some TLC and I found out- raise your hand if you've ever had an allergy dog. Now that I've got my health issues under control I can focus on finding a family and enjoying forever. I lived with other dogs previously but am very reactive to other pets in the shelter environment. I love kids and I'd be lying if I said I didn't have a little bit of a stubborn streak. I'm a patient and sweet girl who can't wait to find her people.",
+        "bio": "Have you ever seen such a beautiful smile? My name is Koko and I'm feeling good and ready to find love. I came to the shelter in need of some TLC and I found out- raise your hand if you've ever had an allergy dog. Now that I've got my health issues under control I can focus on finding a family and enjoying forever. I lived with other dogs previously but am very reactive to other pets in the shelter environment. I love kids and I'd be lying if I said I didn't have a little bit of a stubborn streak. I'm a patient and sweet girl who can't wait to find her people. Less",
         "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1353003471",
         "url": "https://www.adoptapet.com/pet/50061822-wausau-wisconsin-american-pit-bull-terrier-mix",
         "firstSeen": "2026-11-19T08:32:12.861Z"
@@ -271,7 +271,7 @@
         "breed": "Domestic Shorthair",
         "age": "9 mos",
         "gender": "Female",
-        "bio": "Hey there, I'm Annabeth! I'm a purrfectly fabulous feline that is here at HSMC looking for a new place to call home. I'm adventurous, brave and ready to tackle on the quest of find my new home! I think I'd make a great fit in just about any home so you better come see me soon!* Annabeth is currently being fostered at the Starry Night Cat Cafe in Stevens Point. For more information on meeting with Annabeth please visit https://www.starrynightcatcafe.com/visit",
+        "bio": "Hey there, I'm Annabeth! I'm a purrfectly fabulous feline that is here at HSMC looking for a new place to call home. I'm adventurous, brave and ready to tackle on the quest of find my new home! I think I'd make a great fit in just about any home so you better come see me soon!* Annabeth is currently being fostered at the Starry Night Cat Cafe in Stevens Point. For more information on meeting with Annabeth please visit https://www.starrynightcatcafe.com/visitLess",
         "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1336801109",
         "url": "https://www.adoptapet.com/pet/49360593-wausau-wisconsin-cat",
         "firstSeen": "2026-09-18T05:41:46.985Z"
@@ -282,7 +282,7 @@
         "breed": "Domestic Shorthair",
         "age": "Adult",
         "gender": "Male",
-        "bio": "Are you hiring a mouser? I am looking for a job as a barn cat. Apply for me today! Less",
+        "bio": "Are you hiring a mouser? I am looking for a job as a barn cat. Apply for me today!",
         "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1352669129",
         "url": "https://www.adoptapet.com/pet/50045689-wausau-wisconsin-cat",
         "firstSeen": "2026-11-18T08:20:31.729Z"
@@ -383,7 +383,7 @@
         "gender": "Female",
         "bio": "Hellooo there! My name is Tilly and if I had to choose three words to describe myself I'd pick FUN, FRIENDLY and FABULOUS. I'm a growing gal with dreams to chase and when it comes to love, I'm ready to dive in with all four paws. I'm great at making friends, wagging my tail and turning your frown upside down. I can't wait to be a part of your family and take up space in your world; I know you'll be the most important part of mine!",
         "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1353274998",
-        "url": "https://www.adoptapet.com/pet/47463531-wausau-wisconsin-australian-cattle-dog-mix",
+        "url": "https://www.adoptapet.com/pet/47463531-wausau-wisconsin-australian-cattle-dog-australian-shepherd-mix",
         "firstSeen": "2026-11-20T08:14:37.120Z"
       },
       {
@@ -490,7 +490,7 @@
         "breed": "Chihuahua / Rat Terrier",
         "age": "1 yr 3 mos",
         "gender": "Male",
-        "bio": "Small but mighty, that's me! My name is Bishop and I'm a little dog with a big attitude. And look, if we're putting it all on the table, I guess I should just be honest and tell you that I can be a bit of a jerk sometimes. I don't like other dogs, I'm not always great at making new friends and I probably would bite you if you really pushed me. Not every person is social and happy all the time, and not every dog is either. I like to keep my circle small and will be loyal to a fault to my person when I find them. Honesty is the best policy so I thought it'd be best to let you know what you're signing up for. See you soon? Less",
+        "bio": "Small but mighty, that's me! My name is Bishop and I'm a little dog with a big attitude. And look, if we're putting it all on the table, I guess I should just be honest and tell you that I can be a bit of a jerk sometimes. I don't like other dogs, I'm not always great at making new friends and I probably would bite you if you really pushed me. Not every person is social and happy all the time, and not every dog is either. I like to keep my circle small and will be loyal to a fault to my person when I find them. Honesty is the best policy so I thought it'd be best to let you know what you're signing up for. See you soon?",
         "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1356701099",
         "url": "https://www.adoptapet.com/pet/50205975-wausau-wisconsin-chihuahua-rat-terrier-mix",
         "firstSeen": "2026-12-04T21:20:42.852Z"
@@ -507,17 +507,6 @@
         "firstSeen": "2026-12-04T21:20:42.852Z"
       },
       {
-        "name": "King",
-        "species": "Dog",
-        "breed": "Boxer",
-        "age": "7 yrs 2 mos",
-        "gender": "Male",
-        "bio": "How can you resist a face like this? My name is King and I've got this exact same goofy grin on my face as I think about how happy I would be loving someone like you. I'm an active dog whose keys to happiness are exercise and adventure. I love people and other dogs but my new home will have to be a no cat or small animal zone; and that's not something we can compromise on. I can't wait to meet you!",
-        "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1347967098",
-        "url": "https://www.adoptapet.com/pet/49822295-wausau-wisconsin-boxer-mix",
-        "firstSeen": "2026-10-30T06:55:17.417Z"
-      },
-      {
         "name": "Kiba",
         "species": "Dog",
         "breed": "Chihuahua / American Pit Bull Terrier",
@@ -527,6 +516,17 @@
         "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1346245814",
         "url": "https://www.adoptapet.com/pet/49750841-wausau-wisconsin-chihuahua-american-pit-bull-terrier-mix",
         "firstSeen": "2026-10-23T17:40:15.193Z"
+      },
+      {
+        "name": "King",
+        "species": "Dog",
+        "breed": "Boxer",
+        "age": "7 yrs 2 mos",
+        "gender": "Male",
+        "bio": "How can you resist a face like this? My name is King and I've got this exact same goofy grin on my face as I think about how happy I would be loving someone like you. I'm an active dog whose keys to happiness are exercise and adventure. I love people and other dogs but my new home will have to be a no cat or small animal zone; and that's not something we can compromise on. I can't wait to meet you!",
+        "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1347967098",
+        "url": "https://www.adoptapet.com/pet/49822295-wausau-wisconsin-boxer-mix",
+        "firstSeen": "2026-10-30T06:55:17.417Z"
       },
       {
         "name": "Yeti",
@@ -545,7 +545,7 @@
         "breed": "Domestic Shorthair",
         "age": "5 mos",
         "gender": "Female",
-        "bio": "Hi there, I'm Fashion! I'm a sweet girl that is hoping you will be the one to adopt me! I'm a great cat that loves other cats, playing with toys and being around those that I love! Come visit me soon!* Fashion is currently being fostered at the Starry Night Cat Cafe in Stevens Point. For more information on meeting with Fashion please visit https://www.starrynightcatcafe.com/visit",
+        "bio": "Hi there, I'm Fashion! I'm a sweet girl that is hoping you will be the one to adopt me! I'm a great cat that loves other cats, playing with toys and being around those that I love! Come visit me soon!* Fashion is currently being fostered at the Starry Night Cat Cafe in Stevens Point. For more information on meeting with Fashion please visit https://www.starrynightcatcafe.com/visitLess",
         "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1339277398",
         "url": "https://www.adoptapet.com/pet/49447945-wausau-wisconsin-cat",
         "firstSeen": "2026-09-26T05:58:56.751Z"
@@ -556,7 +556,7 @@
         "breed": "Domestic Shorthair",
         "age": "1 yr 3 mos",
         "gender": "Male",
-        "bio": "Hiya, I'm Whispers! I'm a handsome guy that is here at HSMC looking for a new place to call home. I wasn't getting along with the other pets in my home, so here I am! I know there is someone out there for me! I'm told I'm very handsome, snuggly and very happy go lucky - so you better come visit me soon!* Whispers is currently being fostered at the Starry Night Cat Cafe in Stevens Point. For more information on meeting with Whispers please visit https://www.starrynightcatcafe.com/visitLess",
+        "bio": "Hiya, I'm Whispers! I'm a handsome guy that is here at HSMC looking for a new place to call home. I wasn't getting along with the other pets in my home, so here I am! I know there is someone out there for me! I'm told I'm very handsome, snuggly and very happy go lucky - so you better come visit me soon!* Whispers is currently being fostered at the Starry Night Cat Cafe in Stevens Point. For more information on meeting with Whispers please visit https://www.starrynightcatcafe.com/visit",
         "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1339277423",
         "url": "https://www.adoptapet.com/pet/49447947-wausau-wisconsin-cat",
         "firstSeen": "2026-09-26T05:58:56.751Z"
@@ -679,7 +679,7 @@
         "gender": "Male",
         "bio": "They call me Lasso and I'm currently in a kennel at the shelter hopin' to rope me in a forever family. I like to keep my circle small and tend to be uneasy in new situations and with new people; can you imagine how scary it was for me to come to the shelter? I'm an independent guy who likes to keep his private life private and I'm loyal to a fault to the ones I love. If you've got a soft spot in your heart for a cowboy like me, I hope you'll consider giving me a chance.",
         "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1347967093",
-        "url": "https://www.adoptapet.com/pet/49398863-wausau-wisconsin-australian-cattle-dog-mix",
+        "url": "https://www.adoptapet.com/pet/49398863-wausau-australian-cattle-dog-mix",
         "firstSeen": "2026-09-22T17:30:12.519Z"
       },
       {
@@ -754,7 +754,7 @@
         "breed": "Husky / Boxer",
         "age": "8 yrs 2 mos",
         "gender": "Female",
-        "bio": "Hi friends, Astrid here. I'm a mature pup who is looking for a retirement home with adult companions and maybe even another dog to settle down with. My tolerance for young children and lots of commotion has dwindled, I'd be happiest in a quiet place with regular exercise, a treat jar that never runs empty and a love that's lasting and true. As you may have noticed, I'm part Husky so I've got a knack for chatting and a sprinkle of sass. I hope your retirement goals sound a lot like mine. Less",
+        "bio": "Hi friends, Astrid here. I'm a mature pup who is looking for a retirement home with adult companions and maybe even another dog to settle down with. My tolerance for young children and lots of commotion has dwindled, I'd be happiest in a quiet place with regular exercise, a treat jar that never runs empty and a love that's lasting and true. As you may have noticed, I'm part Husky so I've got a knack for chatting and a sprinkle of sass. I hope your retirement goals sound a lot like mine.",
         "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1356666641",
         "url": "https://www.adoptapet.com/pet/49516216-wausau-wisconsin-husky-boxer-mix",
         "firstSeen": "2026-12-04T01:52:34.928Z"
@@ -806,36 +806,25 @@
         "firstSeen": "2026-11-21T08:07:25.518Z"
       },
       {
-        "name": "Simon",
-        "species": "Dog",
-        "breed": "Mixed Breed (Medium)",
-        "age": "3 mos",
-        "gender": "Male",
-        "bio": "If happiness had four legs, it might look a lot like Simon! This mixed-breed guy is a happy little fella who is ready to prance his way into just about any adventure. Whether he's exploring somewhere new or simply enjoying the day, Simon seems to believe life is better when you're having fun! He's looking for a family to share all that happiness with and would love someone to join him on his next big adventure. If you're missing a little extra joy in your life, Simon might be just the guy! Less",
-        "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1356628118",
-        "url": "https://www.adoptapet.com/pet/50203138-neillsville-wisconsin-mixed-breed-medium-mix",
-        "firstSeen": "2026-12-04T01:52:34.928Z"
-      },
-      {
         "name": "Ernie",
         "species": "Dog",
         "breed": "Rat Terrier",
         "age": "2 mos",
         "gender": "Male",
-        "bio": "Looking for a new little adventure buddy? Meet Ernie! This adorable Rat Terrier mix is ready to find a family to call his own. With his terrier roots, he's got the potential for plenty of personality, curiosity, and fun! Ernie is looking forward to all the good things that come with having a home of his own: new places to explore, people to love, and a cozy spot to curl up at the end of the day. He's ready to trade shelter life for forever-home life. Could that be with you?",
+        "bio": "Looking for a new little adventure buddy? Meet Ernie! This adorable Rat Terrier mix is ready to find a family to call his own. With his terrier roots, he's got the potential for plenty of personality, curiosity, and fun! Ernie is looking forward to all the good things that come with having a home of his own: new places to explore, people to love, and a cozy spot to curl up at the end of the day. He's ready to trade shelter life for forever-home life. Could that be with you? Less",
         "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1356628084",
         "url": "https://www.adoptapet.com/pet/50203136-neillsville-wisconsin-rat-terrier",
         "firstSeen": "2026-12-04T01:52:34.928Z"
       },
       {
-        "name": "Mya",
+        "name": "Simon",
         "species": "Dog",
-        "breed": "Labrador Retriever / Mixed Breed (Medium)",
-        "age": "1 yr 2 mos",
-        "gender": "Female",
-        "bio": "Get ready for some fun because Mya is bringing the energy! This beautiful Black Lab mix is a sweet girl with plenty of enthusiasm and a whole lot of love to give. She's always ready for her next adventure and would love a family who can keep up with her playful spirit! Whether it's going for walks, playing outside, or just spending time with her favorite people, Mya is happiest when she's part of the action. She's got the energy to keep you moving and the sweetness to make every day a little brighter. Looking for a fun-loving companion who will keep life interesting? Mya might just be your girl! Less",
-        "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1356628160",
-        "url": "https://www.adoptapet.com/pet/50203140-neillsville-wisconsin-labrador-retriever-mixed-breed-medium-mix",
+        "breed": "Mixed Breed (Medium)",
+        "age": "3 mos",
+        "gender": "Male",
+        "bio": "If happiness had four legs, it might look a lot like Simon! This mixed-breed guy is a happy little fella who is ready to prance his way into just about any adventure. Whether he's exploring somewhere new or simply enjoying the day, Simon seems to believe life is better when you're having fun! He's looking for a family to share all that happiness with and would love someone to join him on his next big adventure. If you're missing a little extra joy in your life, Simon might be just the guy!",
+        "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1356628118",
+        "url": "https://www.adoptapet.com/pet/50203138-neillsville-wisconsin-mixed-breed-medium-mix",
         "firstSeen": "2026-12-04T01:52:34.928Z"
       },
       {
@@ -850,12 +839,23 @@
         "firstSeen": "2026-12-02T11:32:35.370Z"
       },
       {
+        "name": "Mya",
+        "species": "Dog",
+        "breed": "Labrador Retriever / Mixed Breed (Medium)",
+        "age": "1 yr 2 mos",
+        "gender": "Female",
+        "bio": "Get ready for some fun because Mya is bringing the energy! This beautiful Black Lab mix is a sweet girl with plenty of enthusiasm and a whole lot of love to give. She's always ready for her next adventure and would love a family who can keep up with her playful spirit! Whether it's going for walks, playing outside, or just spending time with her favorite people, Mya is happiest when she's part of the action. She's got the energy to keep you moving and the sweetness to make every day a little brighter. Looking for a fun-loving companion who will keep life interesting? Mya might just be your girl! Less",
+        "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1356628160",
+        "url": "https://www.adoptapet.com/pet/50203140-neillsville-wisconsin-labrador-retriever-mixed-breed-medium-mix",
+        "firstSeen": "2026-12-04T01:52:34.928Z"
+      },
+      {
         "name": "Peppermint Patty",
         "species": "Cat",
         "breed": "Cattle Dog / Mixed Breed (Medium)",
         "age": "3 mos",
         "gender": "Female",
-        "bio": "This sweet little girl is as cute as her name! Peppermint Patty is an 15-week-old tricolor Cattle Dog mix weighing about 18 pounds. She’s an Amish rescue who is still learning that the world isn’t such a scary place. She’s a bit shy and skittish at first, but with patience, kindness, and a little encouragement, she’s got so much potential to blossom into a wonderful companion. Peppermint Patty is looking for a family who will give her the time and love she needs to build confidence and discover just how good life can be!",
+        "bio": "This sweet little girl is as cute as her name! Peppermint Patty is an 15-week-old tricolor Cattle Dog mix weighing about 18 pounds. She’s an Amish rescue who is still learning that the world isn’t such a scary place. She’s a bit shy and skittish at first, but with patience, kindness, and a little encouragement, she’s got so much potential to blossom into a wonderful companion. Peppermint Patty is looking for a family who will give her the time and love she needs to build confidence and discover just how good life can be! Less",
         "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1350067200",
         "url": "https://www.adoptapet.com/pet/49913257-neillsville-wisconsin-cattle-dog-mixed-breed-medium-mix",
         "firstSeen": "2026-11-07T06:55:44.188Z"
@@ -866,21 +866,10 @@
         "breed": "Australian Cattle Dog",
         "age": "2 mos",
         "gender": "Male",
-        "bio": "Well, hello there! Eddie is looking for someone to share life's little adventures with. He's ready for a fresh start, a place to call home, and a family who will make him feel like he's exactly where he belongs. There's nothing quite like the feeling of finding your person, and Eddie is hoping his is out there waiting for him. Maybe it's you! Less",
+        "bio": "Well, hello there! Eddie is looking for someone to share life's little adventures with. He's ready for a fresh start, a place to call home, and a family who will make him feel like he's exactly where he belongs. There's nothing quite like the feeling of finding your person, and Eddie is hoping his is out there waiting for him. Maybe it's you!",
         "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1356628202",
         "url": "https://www.adoptapet.com/pet/50203142-neillsville-wisconsin-australian-cattle-dog",
         "firstSeen": "2026-12-04T01:52:34.928Z"
-      },
-      {
-        "name": "Nana",
-        "species": "Dog",
-        "breed": "Coonhound",
-        "age": "4 yrs 6 mos",
-        "gender": "Female",
-        "bio": "For too long, Nana's world was limited to four basement walls. Abandoned alongside her companions, Reyn and Connie, she waited patiently for someone to find her—and thankfully, that day finally came. Now Nana is getting the chance to experience all the things every dog should know: kindness, security, soft beds, full bellies, and people who wont leave her behind. She's a beautiful coonhound with so much love still waiting to give to the right family. Nana doesn't need a perfect home—she just needs one that's patient, understanding, and ready to show her that forever really can mean forever. If you're looking for a loyal friend whose best days are still ahead, Nana is waiting to meet you! Less",
-        "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1353810078",
-        "url": "https://www.adoptapet.com/pet/50094315-neillsville-wisconsin-coonhound-mix",
-        "firstSeen": "2026-11-22T07:52:48.082Z"
       },
       {
         "name": "Biggie",
@@ -894,15 +883,15 @@
         "firstSeen": "2026-11-16T07:46:55.213Z"
       },
       {
-        "name": "Sarah",
-        "species": "Cat",
-        "breed": "Domestic Shorthair",
-        "age": "1 yr",
+        "name": "Nana",
+        "species": "Dog",
+        "breed": "Coonhound",
+        "age": "4 yrs 6 mos",
         "gender": "Female",
-        "bio": "Sarah is a beautiful 1-year-old tabby girl who's ready to find a family to call her own! She's past the tiny kitten stage but still has plenty of life, love, and adventures ahead of her. At a year old, Sarah is a wonderful age for someone looking for a young feline companion who's ready to settle into a home and build a special bond with her people. She's hoping her next chapter includes a cozy home, a loving family, and a lifetime of being someone's favorite kitty. Could Sarah be the one you've been looking for? Less",
-        "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1356878651",
-        "url": "https://www.adoptapet.com/pet/50213550-neillsville-wisconsin-cat",
-        "firstSeen": "2026-12-04T21:20:42.852Z"
+        "bio": "For too long, Nana's world was limited to four basement walls. Abandoned alongside her companions, Reyn and Connie, she waited patiently for someone to find her—and thankfully, that day finally came. Now Nana is getting the chance to experience all the things every dog should know: kindness, security, soft beds, full bellies, and people who wont leave her behind. She's a beautiful coonhound with so much love still waiting to give to the right family. Nana doesn't need a perfect home—she just needs one that's patient, understanding, and ready to show her that forever really can mean forever. If you're looking for a loyal friend whose best days are still ahead, Nana is waiting to meet you! Less",
+        "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1353810078",
+        "url": "https://www.adoptapet.com/pet/50094315-neillsville-wisconsin-coonhound-mix",
+        "firstSeen": "2026-11-22T07:52:48.082Z"
       },
       {
         "name": "Mary",
@@ -914,6 +903,17 @@
         "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1354204375",
         "url": "https://www.adoptapet.com/pet/50108795-neillsville-wisconsin-cat",
         "firstSeen": "2026-11-24T00:33:26.340Z"
+      },
+      {
+        "name": "Sarah",
+        "species": "Cat",
+        "breed": "Domestic Shorthair",
+        "age": "1 yr",
+        "gender": "Female",
+        "bio": "Sarah is a beautiful 1-year-old tabby girl who's ready to find a family to call her own! She's past the tiny kitten stage but still has plenty of life, love, and adventures ahead of her. At a year old, Sarah is a wonderful age for someone looking for a young feline companion who's ready to settle into a home and build a special bond with her people. She's hoping her next chapter includes a cozy home, a loving family, and a lifetime of being someone's favorite kitty. Could Sarah be the one you've been looking for? Less",
+        "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1356878651",
+        "url": "https://www.adoptapet.com/pet/50213550-neillsville-wisconsin-cat",
+        "firstSeen": "2026-12-04T21:20:42.852Z"
       },
       {
         "name": "Charlie",
@@ -943,7 +943,7 @@
         "breed": "Australian Cattle Dog",
         "age": "2 mos",
         "gender": "Male",
-        "bio": "Don't let another day go by without meeting Griswald! This guy is waiting for his chance to find a family and a home to call his own. He's ready for all the little things that make life special, from having his own cozy spot to being someone's favorite companion. Griswald has a whole new chapter ahead of him, and we'd love nothing more than to see it begin with a forever family. Could you be the one he's been waiting for? Less",
+        "bio": "Don't let another day go by without meeting Griswald! This guy is waiting for his chance to find a family and a home to call his own. He's ready for all the little things that make life special, from having his own cozy spot to being someone's favorite companion. Griswald has a whole new chapter ahead of him, and we'd love nothing more than to see it begin with a forever family. Could you be the one he's been waiting for?",
         "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1356628256",
         "url": "https://www.adoptapet.com/pet/50203144-neillsville-wisconsin-australian-cattle-dog",
         "firstSeen": "2026-12-04T01:52:34.928Z"
@@ -954,7 +954,7 @@
         "breed": "Terrier (Unknown Type, Small) / Australian Shepherd",
         "age": "6 mos",
         "gender": "Male",
-        "bio": "Ozzy is a little wild man with a serious talent for making people laugh! This terrier mix is energetic, goofy, loud, playful, and always ready for his next adventure. Ozzy has that unmistakable terrier personality. He’s curious, busy, enthusiastic, and absolutely loves to play. Whether he’s wrestling with a sibling, zooming around, investigating something suspicious, or making his opinions known, Ozzy knows how to keep things interesting! He’s looking for a family who will give him plenty of exercise, enrichment, training, and love while he grows into his big personality. If you want a puppy who will keep you laughing and never let life get boring, Ozzy is your guy!",
+        "bio": "Ozzy is a little wild man with a serious talent for making people laugh! This terrier mix is energetic, goofy, loud, playful, and always ready for his next adventure. Ozzy has that unmistakable terrier personality. He’s curious, busy, enthusiastic, and absolutely loves to play. Whether he’s wrestling with a sibling, zooming around, investigating something suspicious, or making his opinions known, Ozzy knows how to keep things interesting! He’s looking for a family who will give him plenty of exercise, enrichment, training, and love while he grows into his big personality. If you want a puppy who will keep you laughing and never let life get boring, Ozzy is your guy! Less",
         "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1347610680",
         "url": "https://www.adoptapet.com/pet/49807093-neillsville-wisconsin-terrier-unknown-type-small-mix",
         "firstSeen": "2026-10-29T06:51:27.635Z"
@@ -1044,7 +1044,7 @@
         "gender": "Female",
         "bio": "Meet Teller, a brilliant young dog with a thoughtful heart and a story that's led her right back to us through no fault of her own. At just 10 months old, this Rat Terrier and Cattle Dog mix already shows off her impressive intelligence and communication skills. She even knows how to use a button to let you know when she needs to go potty! Teller was originally adopted but sadly returned due to changes in her owner's circumstances. Because of that, she can be a little slow to trust when meeting new people and adjusting to new environments. She likes to take her time observing the world and figuring out who feels safe. But once Teller decides you're her person, she truly shines. She becomes a deeply loyal, affectionate, and devoted companion who sticks close and bonds hard. Her smart, attentive nature makes her an incredible partner for someone willing to give her patience and consistency. With her mix of brains, sensitivity, and heart, Teller will thrive in a calm, understanding home that lets her open up at her own pace. In return, she offers one of the most rewarding bonds you can ask for. Teller isn't just looking for a home, but is looking for someone to trust completely. Less",
         "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1337278379",
-        "url": "https://www.adoptapet.com/pet/49381147-neillsville-wisconsin-rat-terrier-cattle-dog-mix",
+        "url": "https://www.adoptapet.com/pet/49381147-neillsville-rat-terrier-mix",
         "firstSeen": "2026-09-25T18:34:06.735Z"
       },
       {
@@ -1059,17 +1059,6 @@
         "firstSeen": "2026-11-16T22:42:53.502Z"
       },
       {
-        "name": "Bert",
-        "species": "Dog",
-        "breed": "Rat Terrier",
-        "age": "2 mos",
-        "gender": "Male",
-        "bio": "This little guy is ready to wiggle his way right into your heart! Bert is a Rat Terrier mix with plenty of charm and a whole lot of potential to become someone's new best friend. Whether he's exploring the world around him, enjoying some attention, or simply hanging out with his favorite people, Bert is ready to start his next chapter. He's hoping there's a family out there looking for a new four-legged sidekick! Could Bert be the missing piece to your family? Less",
-        "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1356628103",
-        "url": "https://www.adoptapet.com/pet/50203137-neillsville-wisconsin-rat-terrier",
-        "firstSeen": "2026-12-04T01:52:34.928Z"
-      },
-      {
         "name": "Gru",
         "species": "Dog",
         "breed": "Border Collie / Mixed Breed (Medium)",
@@ -1079,6 +1068,28 @@
         "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1352663853",
         "url": "https://www.adoptapet.com/pet/50047597-neillsville-wisconsin-border-collie-mix",
         "firstSeen": "2026-11-18T08:20:31.729Z"
+      },
+      {
+        "name": "Bert",
+        "species": "Dog",
+        "breed": "Rat Terrier",
+        "age": "2 mos",
+        "gender": "Male",
+        "bio": "This little guy is ready to wiggle his way right into your heart! Bert is a Rat Terrier mix with plenty of charm and a whole lot of potential to become someone's new best friend. Whether he's exploring the world around him, enjoying some attention, or simply hanging out with his favorite people, Bert is ready to start his next chapter. He's hoping there's a family out there looking for a new four-legged sidekick! Could Bert be the missing piece to your family?",
+        "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1356628103",
+        "url": "https://www.adoptapet.com/pet/50203137-neillsville-wisconsin-rat-terrier",
+        "firstSeen": "2026-12-04T01:52:34.928Z"
+      },
+      {
+        "name": "Hendrix",
+        "species": "Dog",
+        "breed": "Terrier (Unknown Type, Small) / Australian Shepherd",
+        "age": "6 mos",
+        "gender": "Male",
+        "bio": "Hendrix is a little terrier mix with a rockstar personality! He is energetic, playful, goofy, and always ready to turn the volume up to eleven. Like any good terrier puppy, Hendrix is curious about EVERYTHING. He loves to play, explore, wrestle, zoom around, and generally make sure there is never a dull moment. He’s got a fun-loving personality and plenty of puppy energy that will need an outlet through play, exercise, training, and enrichment. If your idea of the perfect puppy includes a little bit of chaos, a lot of laughs, and an adorable face you can’t resist, Hendrix could be your next best friend! Less",
+        "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1327670964",
+        "url": "https://www.adoptapet.com/pet/48979510-neillsville-wisconsin-terrier-unknown-type-small-australian-shepherd-mix",
+        "firstSeen": "2026-08-13T03:28:05.264Z"
       },
       {
         "name": "Bowie",
@@ -1097,21 +1108,10 @@
         "breed": "Terrier (Unknown Type, Small) / Australian Shepherd",
         "age": "6 mos",
         "gender": "Male",
-        "bio": "Lennon is a goofy little terrier mix who is always ready for fun! He’s energetic, playful, curious, and has absolutely no shortage of puppy personality. Lennon loves to run, wrestle, explore, and join in on whatever his siblings are doing. He has the classic terrier enthusiasm and can be delightfully loud when he feels like sharing his thoughts with the world. He’s still young and learning, so his future family should be prepared for plenty of puppy energy, training, chewing, zoomies, and general silliness. With the right family, Lennon will have everything he needs to grow into a happy, well-rounded companion—and he’s sure to provide plenty of laughs along the way! Less",
+        "bio": "Lennon is a goofy little terrier mix who is always ready for fun! He’s energetic, playful, curious, and has absolutely no shortage of puppy personality. Lennon loves to run, wrestle, explore, and join in on whatever his siblings are doing. He has the classic terrier enthusiasm and can be delightfully loud when he feels like sharing his thoughts with the world. He’s still young and learning, so his future family should be prepared for plenty of puppy energy, training, chewing, zoomies, and general silliness. With the right family, Lennon will have everything he needs to grow into a happy, well-rounded companion—and he’s sure to provide plenty of laughs along the way!",
         "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1329451442",
-        "url": "https://www.adoptapet.com/pet/49053121-neillsville-wisconsin-terrier-unknown-type-small-australian-shepherd-mix",
+        "url": "https://www.adoptapet.com/pet/49053121-neillsville-terrier-unknown-type-small-mix",
         "firstSeen": "2026-09-01T06:08:45.634Z"
-      },
-      {
-        "name": "Hendrix",
-        "species": "Dog",
-        "breed": "Terrier (Unknown Type, Small) / Australian Shepherd",
-        "age": "6 mos",
-        "gender": "Male",
-        "bio": "Hendrix is a little terrier mix with a rockstar personality! He is energetic, playful, goofy, and always ready to turn the volume up to eleven. Like any good terrier puppy, Hendrix is curious about EVERYTHING. He loves to play, explore, wrestle, zoom around, and generally make sure there is never a dull moment. He’s got a fun-loving personality and plenty of puppy energy that will need an outlet through play, exercise, training, and enrichment. If your idea of the perfect puppy includes a little bit of chaos, a lot of laughs, and an adorable face you can’t resist, Hendrix could be your next best friend! Less",
-        "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1327670964",
-        "url": "https://www.adoptapet.com/pet/48979510-neillsville-wisconsin-terrier-unknown-type-small-mix",
-        "firstSeen": "2026-08-13T03:28:05.264Z"
       },
       {
         "name": "Darla",
@@ -1184,10 +1184,10 @@
       {
         "name": "Rocket",
         "species": "Dog",
-        "breed": "Chihuahua / Mixed Breed (Medium)",
-        "age": "2 yrs",
+        "breed": "Chihuahua Mixed Breed (Medium)",
+        "age": "",
         "gender": "Male",
-        "bio": "Rocket is a black/brown/chocolate Chihuahua / Mixed Breed (Medium) dog, 2 yrs old.",
+        "bio": "Rocket is a Chihuahua Mixed Breed (Medium) dog.",
         "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1357164300",
         "url": "https://www.adoptapet.com/pet/50227458-friendship-wisconsin-chihuahua-mixed-breed-medium-mix",
         "firstSeen": "2026-12-06T08:39:22.083Z"
@@ -1206,10 +1206,10 @@
       {
         "name": "Salem",
         "species": "Dog",
-        "breed": "Australian Kelpie Husky",
-        "age": "",
+        "breed": "Australian Kelpie / Husky",
+        "age": "2 yrs",
         "gender": "Female",
-        "bio": "Salem is an Australian Kelpie Husky dog.",
+        "bio": "Salem is a brown/chocolate/white Australian Kelpie / Husky dog, 2 yrs old. Spayed.",
         "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1353679723",
         "url": "https://www.adoptapet.com/pet/50089060-friendship-wisconsin-australian-kelpie-husky-mix",
         "firstSeen": "2026-11-21T19:54:46.293Z"
@@ -1281,15 +1281,15 @@
         "firstSeen": "2026-12-06T08:39:22.083Z"
       },
       {
-        "name": "Coach",
+        "name": "Hunk",
         "species": "Dog",
-        "breed": "Mixed Breed (Medium)",
-        "age": "2 mos",
+        "breed": "Mixed Breed (Large)",
+        "age": "4 yrs",
         "gender": "Male",
-        "bio": "Coach is a black/white Mixed Breed (Medium) puppy, 2 mos old. Neutered.",
-        "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1354869499",
-        "url": "https://www.adoptapet.com/pet/50135820-friendship-wisconsin-mixed-breed-medium-mix",
-        "firstSeen": "2026-11-26T09:17:01.661Z"
+        "bio": "Hunk is a tan/yellow/fawn Mixed Breed (Large) dog, 4 yrs old.",
+        "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1357308614",
+        "url": "https://www.adoptapet.com/pet/50234348-friendship-wisconsin-mixed-breed-large-mix",
+        "firstSeen": "2026-12-06T21:03:18.552Z"
       }
     ],
     "lincoln": [
@@ -1301,7 +1301,7 @@
         "gender": "Female",
         "bio": "Sapphire is a quiet young lady who would do well in a calm home or a home with other cats. She gets along great with other felines and does enjoy getting pets and treats.",
         "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1341918885",
-        "url": "https://www.adoptapet.com/pet/49568628-merrill-cat",
+        "url": "https://www.adoptapet.com/pet/49568628-merrill-wisconsin-cat",
         "firstSeen": "2026-10-07T07:01:39.429Z"
       },
       {
@@ -1554,18 +1554,8 @@
         "gender": "Male",
         "bio": "Ello again...In case you forgot, I'm Gretzky. I've been in foster care for a long time now and I've really got a good schedule down. I'll tell you about it if you want....First I wake up and am excited to go potty outside. It's one of my favorite times and I may bark or nip your butt with excitement. Don't worry, I'm not /that/ excited. I just really have to pee. Then I come inside and lay on my beddy. It's my favorite spot. Unfortunately, I'm what my foster calls 'a babe magnet.' This means my canine and feline roommates will come to snuggle in my beddy with me, even in very warm temperatures. I don't understand it either. So we spend the next several hours rotating beddies until lunch, when we go back outside. Much sleeping is had. And snacks. Then the garage door opens and my room mates and I loose our collective minds because foster M'mam is home! I love her. And it means we get to do the best thing ever: walkies. I love pooping when I'm on a leash. I love walking. I don't need to smell anything, I don't care. I just like to walk. Especially in the woods! Sometimes we will see people on our walk. It makes me very nervous. Sometimes they will ask to pet me. I tell them 'No Thank You' by desperately trying to get away from them. Then I am edgy the rest of the walk. What if they secretly pop out of a bush to pet me?? Sometimes my foster M'mam will lock me in the bathroom and pet me. I've gotten used to this strange habit, but I don't really like it. Then, after food smells (someti",
         "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1124575559",
-        "url": "https://www.adoptapet.com/pet/41494794-wausau-wisconsin-mixed-breed-medium"
-      },
-      {
-        "name": "Russell",
-        "species": "Dog",
-        "breed": "Poodle (Standard)",
-        "age": "1 yr 2 mos",
-        "gender": "Male",
-        "bio": "I’M FREE! After 10 months in a small cage, I’m finally out and learning what it means to be a puppy. WOOHOO!I’m Russell, and I’m ready to make up for lost time. I’m looking for an active, patient family with another dog to run and play with — bonus points for a fenced yard where I can really let loose. I’m doing great with house training, and I’m working on my leash manners and getting comfortable in my crate. Now that I’ve discovered toys (and, okay, also magazines ), I’m all about chewing, playing, and exploring everything I missed out on. I’ve got a lot of energy and I’m eager to learn — I just need you to help me burn it off with walks, runs, and plenty of stimulation. Think we could be a match? Apply for me — I’m Russell, and I can’t wait to meet you! You can apply for me at: https://www.fetchfosterandrescue.com/adopt",
-        "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1321308923",
-        "url": "https://www.adoptapet.com/pet/48719152-wausau-wisconsin-poodle-standard-mix",
-        "firstSeen": "2026-07-19T04:23:20.212Z"
+        "url": "https://www.adoptapet.com/pet/41494794-wausau-mixed-breed-medium-mix",
+        "firstSeen": "2026-06-17T06:20:15.925Z"
       },
       {
         "name": "Fortune",
@@ -1592,12 +1582,23 @@
         "name": "Lola Jean",
         "species": "Dog",
         "breed": "Wheaten Terrier",
-        "age": "10 yrs 6 mos",
+        "age": "",
         "gender": "Female",
-        "bio": "Take Me Out to the Ball Game With This MVP (Most Valuable Pupper), Lola Jean! Not every player hits home runs; some just make the dugout a better place to be. Meet Lola Jean, a sweet 10-year-old Soft Coated Wheaten Terrier looking for a low-key forever team to call her own. Player Profile Current Status: Free agent looking for a long-term contract. Favorite Pastime: Watching the game from the comfort of the couch next to her teammates, enjoying a seventh-inning stretch (and nap), and soaking up all the scratches. Clubhouse Manners: Fully house trained and walks well on a leash. She respects the team rules! Scouting Report: Whether you want an MVP for couch-cuddling or a shotgun rider, this girl is ready. Lola has a great disposition, a champion-level wiggle, and is always ready for the next inning of fun. Ideal Stadium: A calm home with a cozy bed, patient humans, and a quiet yard where she can take things at her own pace. Most of all, a manager (or managers) who will give her plenty of love. You don't need a grand slam to win at life, just a loyal best friend like Lola Jean. Ready to sign this sweetheart to a lifelong contract? Step up to the plate and fill out an application. Apply today! Apply today: https://www.fetchfosterandrescue.com/adopt",
+        "bio": "Lola Jean is a Wheaten Terrier dog.",
         "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1351827393",
         "url": "https://www.adoptapet.com/pet/50003103-wausau-wisconsin-wheaten-terrier",
         "firstSeen": "2026-11-14T07:28:37.589Z"
+      },
+      {
+        "name": "Russell",
+        "species": "Dog",
+        "breed": "Poodle (Standard)",
+        "age": "1 yr 2 mos",
+        "gender": "Male",
+        "bio": "I’M FREE! After 10 months in a small cage, I’m finally out and learning what it means to be a puppy. WOOHOO!I’m Russell, and I’m ready to make up for lost time. I’m looking for an active, patient family with another dog to run and play with — bonus points for a fenced yard where I can really let loose. I’m doing great with house training, and I’m working on my leash manners and getting comfortable in my crate. Now that I’ve discovered toys (and, okay, also magazines ), I’m all about chewing, playing, and exploring everything I missed out on. I’ve got a lot of energy and I’m eager to learn — I just need you to help me burn it off with walks, runs, and plenty of stimulation. Think we could be a match? Apply for me — I’m Russell, and I can’t wait to meet you! You can apply for me at: https://www.fetchfosterandrescue.com/adopt",
+        "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1321308923",
+        "url": "https://www.adoptapet.com/pet/48719152-wausau-wisconsin-poodle-standard-mix",
+        "firstSeen": "2026-07-19T04:23:20.212Z"
       },
       {
         "name": "Zoey",
@@ -1614,9 +1615,9 @@
         "name": "Turbo",
         "species": "Dog",
         "breed": "Hound (Unknown Type)",
-        "age": "",
+        "age": "8 yrs 5 mos",
         "gender": "Female",
-        "bio": "Turbo is a Hound (Unknown Type) dog.",
+        "bio": "Meet Turbo Say hello to Turbo, a sweet 8-year-old Plott Hound who is ready to find a family of her very own! Turbo is a loving/sometimes playful/gentle/goofy pup who loves - walks, snuggling on the couch under a blanket, or just hanging out wherever you are. She is happiest when she is outside just soaking up some sun or in your bed with you at night. Her foster mom says, Turbo has been great. We have been working on counter surfing and barking. She is house-trained/crate-trained and leash-trained, but we have been working on that too as she is a hound and she likes to pull, which is understandable as they were bred to hunt after all. She is not fond of car rides, but loves to go in the car. She would do great with dogs/kids. Not sure about cats. Like every dog, Turbo has her own unique personality and may need a little time, patience, and encouragement while settling into a new home. But once she feels comfortable, she’ll reward you with plenty of love and loyalty. If you’re looking for a bed partner/goofy/loving companion who will be your best friend, Turbo might just be the one! Interested in giving Turbo a forever home? Apply to adopt and come meet this wonderful pup! You can apply for this pup at: https://www.fetchfosterandrescue.com/adopt",
         "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1197720483",
         "url": "https://www.adoptapet.com/pet/43382729-wausau-wisconsin-hound-unknown-type"
       },
@@ -1952,9 +1953,9 @@
         "name": "Mickey",
         "species": "Dog",
         "breed": "Mixed Breed (Medium)",
-        "age": "",
+        "age": "3 yrs 6 mos",
         "gender": "Male",
-        "bio": "Mickey is a Mixed Breed (Medium) dog.",
+        "bio": "Meet Micky! Micky is a sweet 3-year-old boy who is ready to find a loving family of his own. He came to us as a stray, but despite his rough start, Micky is nothing but a love bug who enjoys being around people and soaking up affection. Micky knows his basic commands and is eager to please, making him a great companion for someone who wants a dog they can continue to work and bond with. He does have a prey drive, so his new family should be mindful of this when it comes to smaller animals. Above all, Micky is a very sweet, affectionate boy with so much love to give. He’s been waiting for his chance at a forever home, and we’d love to see him become the cherished companion he deserves to be.* NO cats or other small critters please, I may do well with another dog - unsure how I feel about kids!* Less",
         "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1356901517",
         "url": "https://www.adoptapet.com/pet/48141944-wisconsin-rapids-wisconsin-mixed-breed-medium-mix",
         "firstSeen": "2026-10-04T06:41:26.012Z"
@@ -1976,7 +1977,7 @@
         "breed": "St. Bernard",
         "age": "1 yr 9 mos",
         "gender": "Male",
-        "bio": "Meet Willie, our shy boy! Willie is a 10 month old Saint Bernard with a light cream coat. At first, he is a bashful youngster, but as he gains confidence, he becomes an active, joyful boy. Willie likes to go for walks and discover new sights and smells. He is fantastic with volunteers and walks extremely well on leashes. His favorite pass time is snuggling with his humans. *Has done well with other dogs - unknown with cats and other small animals, no young kids please!*",
+        "bio": "Meet Willie, our shy boy! Willie is a 10 month old Saint Bernard with a light cream coat. At first, he is a bashful youngster, but as he gains confidence, he becomes an active, joyful boy. Willie likes to go for walks and discover new sights and smells. He is fantastic with volunteers and walks extremely well on leashes. His favorite pass time is snuggling with his humans. *Has done well with other dogs - unknown with cats and other small animals, no young kids please!* Less",
         "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1356939063",
         "url": "https://www.adoptapet.com/pet/46976127-wisconsin-rapids-wisconsin-st-bernard-mix",
         "firstSeen": "2026-06-13T05:23:34.271Z"
@@ -2105,9 +2106,9 @@
         "name": "Brook",
         "species": "Cat",
         "breed": "Domestic Shorthair",
-        "age": "7 yrs 2 mos",
+        "age": "",
         "gender": "Female",
-        "bio": "Meet Brook! This sweet girl came to us as a surrender through no fault of her own and is now looking for a loving forever home to call her own. Brook has a gentle and loving personality and enjoys getting attention from her people. She can be a little shy at first and may need some time to warm up to new faces and surroundings, but once she feels comfortable, her sweet side really shines. She enjoys affection and would love a home where she can feel safe, loved, and get all the attention she deserves. With a little patience and lots of love, Brook is sure to make a wonderful companion. Less",
+        "bio": "Brook is a Domestic Shorthair cat.",
         "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1348218369",
         "url": "https://www.adoptapet.com/pet/49832882-wisconsin-rapids-wisconsin-cat",
         "firstSeen": "2026-10-31T06:48:49.276Z"
@@ -2161,7 +2162,7 @@
         "breed": "Domestic Mediumhair",
         "age": "15 yrs 4 mos",
         "gender": "Female",
-        "bio": "Hi! My name is Stormie! I’m a 15-year-old kitty who came to the shelter as a stray. I may be a senior, but don’t let my age fool you—I still have plenty of energy and personality! I’m a very sweet girl who also enjoys having my own space and taking things at my own pace. I’m looking for a loving forever home where I can be comfortable, enjoy my golden years, and still have plenty of fun! If you have room in your heart for a sweet senior with some pep in her step, I’d love to meet you! Less",
+        "bio": "Hi! My name is Stormie! I’m a 15-year-old kitty who came to the shelter as a stray. I may be a senior, but don’t let my age fool you—I still have plenty of energy and personality! I’m a very sweet girl who also enjoys having my own space and taking things at my own pace. I’m looking for a loving forever home where I can be comfortable, enjoy my golden years, and still have plenty of fun! If you have room in your heart for a sweet senior with some pep in her step, I’d love to meet you!",
         "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1337882772",
         "url": "https://www.adoptapet.com/pet/48928248-wisconsin-rapids-wisconsin-cat",
         "firstSeen": "2026-08-07T03:52:26.020Z"
@@ -2189,17 +2190,6 @@
         "firstSeen": "2026-10-31T06:48:49.276Z"
       },
       {
-        "name": "Minni Mo",
-        "species": "Cat",
-        "breed": "Domestic Shorthair",
-        "age": "3 yrs 3 mos",
-        "gender": "Female",
-        "bio": "Minni Mo is a brown or chocolate Domestic Shorthair cat, 3 yrs 3 mos old.",
-        "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1354224518",
-        "url": "https://www.adoptapet.com/pet/50109746-wisconsin-rapids-wisconsin-cat",
-        "firstSeen": "2026-11-24T00:33:26.340Z"
-      },
-      {
         "name": "Alexandra",
         "species": "Cat",
         "breed": "Domestic Shorthair",
@@ -2211,15 +2201,15 @@
         "firstSeen": "2026-12-02T11:32:35.370Z"
       },
       {
-        "name": "Milo",
+        "name": "Minni Mo",
         "species": "Cat",
         "breed": "Domestic Shorthair",
-        "age": "3 yrs 1 mo",
-        "gender": "Male",
-        "bio": "Milo is a black & white or tuxedo Domestic Shorthair cat, 3 yrs 1 mo old.",
-        "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1347914559",
-        "url": "https://www.adoptapet.com/pet/49819828-wisconsin-rapids-wisconsin-cat",
-        "firstSeen": "2026-10-30T06:55:17.417Z"
+        "age": "3 yrs 3 mos",
+        "gender": "Female",
+        "bio": "Minni Mo is a brown or chocolate Domestic Shorthair cat, 3 yrs 3 mos old.",
+        "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1354224518",
+        "url": "https://www.adoptapet.com/pet/50109746-wisconsin-rapids-wisconsin-cat",
+        "firstSeen": "2026-11-24T00:33:26.340Z"
       },
       {
         "name": "Rue",
@@ -2231,6 +2221,17 @@
         "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1356083764",
         "url": "https://www.adoptapet.com/pet/49768222-wisconsin-rapids-wisconsin-cat",
         "firstSeen": "2026-10-25T05:49:53.808Z"
+      },
+      {
+        "name": "Milo",
+        "species": "Cat",
+        "breed": "Domestic Shorthair",
+        "age": "3 yrs 1 mo",
+        "gender": "Male",
+        "bio": "Milo is a black & white or tuxedo Domestic Shorthair cat, 3 yrs 1 mo old.",
+        "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1347914559",
+        "url": "https://www.adoptapet.com/pet/49819828-wisconsin-rapids-wisconsin-cat",
+        "firstSeen": "2026-10-30T06:55:17.417Z"
       },
       {
         "name": "Ron Stoppable",
@@ -2506,7 +2507,7 @@
         "gender": "Male",
         "bio": "Hello, my name is Garfield and I'm about 4 years old! Just take one look at my handsome face and you'll fall in love immediately, I promise! It doesn't hurt that I'm a big ol' sweetie, too. All I want is your undivided attention and all day sessions of pets and snacks. Is that too much to ask? I don't think so. The other good thing about me is that I enjoy the company of other cats. So if you're looking for a handsome young man to enjoy some companionship with, then I'm the guy for you. Apply to visit me today! Adoption fee is $100. BOGO adoptions! Adopt one cat or kitten and the second is FREE!We do not have open hours for public viewing of our adoptable animals. We are by appointment only. If interested in adopting, please complete our adoption application. Once your application is approved, an appointment will be scheduled to visit with your desired pet. ONLINE APPLICATION can be found at: www.marshfieldpetshelter.org/adoption-applicationAll animals are vet examined, spayed/neutered and microchipped. If old enough, they receive routine vaccinations. FELV test available upon request. Thank you! Less",
         "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1356494828",
-        "url": "https://www.adoptapet.com/pet/43333709-marshfield-cat",
+        "url": "https://www.adoptapet.com/pet/43333709-marshfield-wisconsin-cat",
         "firstSeen": "2026-12-03T15:34:13.131Z"
       },
       {
@@ -2561,7 +2562,7 @@
         "gender": "Male",
         "bio": "Looking for a companion who is sweet, steady, and low-drama? That’s me! I’m Delaware, a 6-year-old boy who has mastered the art of being a 'chill' companion. I’m a very sweet boy who lives for pets and specializes in returning the favor with enthusiastic head butts! If you already have cats, I’m your guy—I’m a fantastic roommate and love sharing my space with my feline friends. I’m happy just hanging out, though I’ll never turn down a fun toy if the mood strikes. If you need a calm companion for yourself or a new best pal for your current cat, apply to visit me today! My adoption fee is $100. BOGO adoptions! Adopt one cat or kitten and the second is FREE!We do not have open hours for public viewing of our adoptable animals. We are by appointment only. If interested in adopting, please complete our adoption application. Once your application is approved, an appointment will be scheduled to visit with your desired pet. ONLINE APPLICATION can be found at: www.marshfieldpetshelter.org/adoption-applicationAll animals are vet examined, spayed/neutered and microchipped. If old enough, they receive routine vaccinations. FELV test available upon request. Thank you! Less",
         "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1275787586",
-        "url": "https://www.adoptapet.com/pet/46772931-marshfield-wisconsin-cat",
+        "url": "https://www.adoptapet.com/pet/46772931-marshfield-cat",
         "firstSeen": "2026-11-21T19:54:46.293Z"
       },
       {
@@ -2770,7 +2771,7 @@
         "breed": "Domestic Longhair",
         "age": "Kitten",
         "gender": "Male",
-        "bio": "Livermush is a kitten born in August 2026. His adoption fee is $85. If you are interested in adopting a cat from HSPC, please complete our adoption application. Approved applicants will be contacted within 3 working days for an appointment. We operate by appointment only. Our online application can be found at: https://hspcwi.org/adopt/ All cats adopted through HSPC are spayed/neutered, microchipped, FeLV & FIV tested, and receive core vaccinations (younger kittens may not be fully vaccinated due to age). If you have any questions or concerns, please email the Cat Adoption Manager at adoption@hspcwi.org We look forward to introducing you to your new cat! December 4, 2026, 5:33 pmLess",
+        "bio": "Livermush is a kitten born in August 2026. His adoption fee is $85. If you are interested in adopting a cat from HSPC, please complete our adoption application. Approved applicants will be contacted within 3 working days for an appointment. We operate by appointment only. Our online application can be found at: https://hspcwi.org/adopt/ All cats adopted through HSPC are spayed/neutered, microchipped, FeLV & FIV tested, and receive core vaccinations (younger kittens may not be fully vaccinated due to age). If you have any questions or concerns, please email the Cat Adoption Manager at adoption@hspcwi.org We look forward to introducing you to your new cat! December 4, 2026, 5:33 pm",
         "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1352582721",
         "url": "https://www.adoptapet.com/pet/50043865-plover-wisconsin-cat",
         "firstSeen": "2026-11-17T21:29:15.169Z"
@@ -2985,17 +2986,6 @@
         "firstSeen": "2026-09-23T05:42:01.620Z"
       },
       {
-        "name": "Hopscotch",
-        "species": "Cat",
-        "breed": "Domestic Shorthair",
-        "age": "Adult",
-        "gender": "Male",
-        "bio": "Hopscotch is a handsome, shy guy who is still settling into the shelter life, so we're still learning about his personality! Check back soon for more information about him! --- Hopscotch is a 3-year-old short-hair male. His adoption fee is $55. If you are interested in adopting a cat from HSPC, please complete our adoption application. Approved applicants will be contacted within 3 working days for an appointment. We operate by appointment only. Our online application can be found at: https://hspcwi.org/adopt/ All cats adopted through HSPC are spayed/neutered, microchipped, FeLV & FIV tested, and receive core vaccinations (younger kittens may not be fully vaccinated due to age). If you have any questions or concerns, please email the Cat Adoption Manager at adoption@hspcwi.org We look forward to introducing you to your new cat! December 4, 2026, 5:33 pmLess",
-        "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1331717877",
-        "url": "https://www.adoptapet.com/pet/49146592-plover-wisconsin-cat",
-        "firstSeen": "2026-08-28T12:36:27.432Z"
-      },
-      {
         "name": "Vlad (Working Cat)",
         "species": "Cat",
         "breed": "Domestic Shorthair",
@@ -3005,6 +2995,17 @@
         "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1356574911",
         "url": "https://www.adoptapet.com/pet/50200836-plover-wisconsin-cat",
         "firstSeen": "2026-12-04T01:52:34.928Z"
+      },
+      {
+        "name": "Waterpark",
+        "species": "Cat",
+        "breed": "Domestic Shorthair",
+        "age": "Adult",
+        "gender": "Female",
+        "bio": "Waterpark is a sweet, curious girl who's ready for her forever home! Waterpark is a little shy with new people, but if you give her just a few minutes, she becomes too curious to hold out and she comes right up asking for scritches and scratches! --- Waterpark is a 2-year-old short-hair female. Her adoption fee is $55. If you are interested in adopting a cat from HSPC, please complete our adoption application. Approved applicants will be contacted within 3 working days for an appointment. We operate by appointment only. Our online application can be found at: https://hspcwi.org/adopt/ All cats adopted through HSPC are spayed/neutered, microchipped, FeLV & FIV tested, and receive core vaccinations (younger kittens may not be fully vaccinated due to age). If you have any questions or concerns, please email the Cat Adoption Manager at adoption@hspcwi.org We look forward to introducing you to your new cat! December 4, 2026, 5:33 pmLess",
+        "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1329046189",
+        "url": "https://www.adoptapet.com/pet/49036138-plover-wisconsin-cat",
+        "firstSeen": "2026-08-18T02:16:48.642Z"
       },
       {
         "name": "A Cappella",
@@ -3029,17 +3030,6 @@
         "firstSeen": "2026-09-11T05:43:43.759Z"
       },
       {
-        "name": "Waterpark",
-        "species": "Cat",
-        "breed": "Domestic Shorthair",
-        "age": "Adult",
-        "gender": "Female",
-        "bio": "Waterpark is a sweet, curious girl who's ready for her forever home! Waterpark is a little shy with new people, but if you give her just a few minutes, she becomes too curious to hold out and she comes right up asking for scritches and scratches! --- Waterpark is a 2-year-old short-hair female. Her adoption fee is $55. If you are interested in adopting a cat from HSPC, please complete our adoption application. Approved applicants will be contacted within 3 working days for an appointment. We operate by appointment only. Our online application can be found at: https://hspcwi.org/adopt/ All cats adopted through HSPC are spayed/neutered, microchipped, FeLV & FIV tested, and receive core vaccinations (younger kittens may not be fully vaccinated due to age). If you have any questions or concerns, please email the Cat Adoption Manager at adoption@hspcwi.org We look forward to introducing you to your new cat! December 4, 2026, 5:33 pmLess",
-        "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1329046189",
-        "url": "https://www.adoptapet.com/pet/49036138-plover-wisconsin-cat",
-        "firstSeen": "2026-08-18T02:16:48.642Z"
-      },
-      {
         "name": "Lala",
         "species": "Cat",
         "breed": "Domestic Shorthair",
@@ -3049,6 +3039,17 @@
         "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1351710210",
         "url": "https://www.adoptapet.com/pet/49994211-plover-wisconsin-cat",
         "firstSeen": "2026-11-13T20:17:13.797Z"
+      },
+      {
+        "name": "Hopscotch",
+        "species": "Cat",
+        "breed": "Domestic Shorthair",
+        "age": "Adult",
+        "gender": "Male",
+        "bio": "Hopscotch is a handsome, shy guy who is still settling into the shelter life, so we're still learning about his personality! Check back soon for more information about him! --- Hopscotch is a 3-year-old short-hair male. His adoption fee is $55. If you are interested in adopting a cat from HSPC, please complete our adoption application. Approved applicants will be contacted within 3 working days for an appointment. We operate by appointment only. Our online application can be found at: https://hspcwi.org/adopt/ All cats adopted through HSPC are spayed/neutered, microchipped, FeLV & FIV tested, and receive core vaccinations (younger kittens may not be fully vaccinated due to age). If you have any questions or concerns, please email the Cat Adoption Manager at adoption@hspcwi.org We look forward to introducing you to your new cat! December 4, 2026, 5:33 pmLess",
+        "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1331717877",
+        "url": "https://www.adoptapet.com/pet/49146592-plover-wisconsin-cat",
+        "firstSeen": "2026-08-28T12:36:27.432Z"
       },
       {
         "name": "Michele",
@@ -3100,7 +3101,7 @@
         "breed": "Domestic Mediumhair",
         "age": "Kitten",
         "gender": "Male",
-        "bio": "Showers is a kitten born in August 2026. His adoption fee is $85. If you are interested in adopting a cat from HSPC, please complete our adoption application. Approved applicants will be contacted within 3 working days for an appointment. We operate by appointment only. Our online application can be found at: https://hspcwi.org/adopt/ All cats adopted through HSPC are spayed/neutered, microchipped, FeLV & FIV tested, and receive core vaccinations (younger kittens may not be fully vaccinated due to age). If you have any questions or concerns, please email the Cat Adoption Manager at adoption@hspcwi.org We look forward to introducing you to your new cat! December 4, 2026, 5:33 pm",
+        "bio": "Showers is a kitten born in August 2026. His adoption fee is $85. If you are interested in adopting a cat from HSPC, please complete our adoption application. Approved applicants will be contacted within 3 working days for an appointment. We operate by appointment only. Our online application can be found at: https://hspcwi.org/adopt/ All cats adopted through HSPC are spayed/neutered, microchipped, FeLV & FIV tested, and receive core vaccinations (younger kittens may not be fully vaccinated due to age). If you have any questions or concerns, please email the Cat Adoption Manager at adoption@hspcwi.org We look forward to introducing you to your new cat! December 4, 2026, 5:33 pmLess",
         "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1350931144",
         "url": "https://www.adoptapet.com/pet/49953395-plover-wisconsin-cat",
         "firstSeen": "2026-11-11T07:37:17.957Z"
@@ -3177,7 +3178,7 @@
         "breed": "Domestic Shorthair",
         "age": "Kitten",
         "gender": "Male",
-        "bio": "Augustus Gloop is a kitten born in September 2026. His adoption fee is $85. If you are interested in adopting a cat from HSPC, please complete our adoption application. Approved applicants will be contacted within 3 working days for an appointment. We operate by appointment only. Our online application can be found at: https://hspcwi.org/adopt/ All cats adopted through HSPC are spayed/neutered, microchipped, FeLV & FIV tested, and receive core vaccinations (younger kittens may not be fully vaccinated due to age). If you have any questions or concerns, please email the Cat Adoption Manager at adoption@hspcwi.org We look forward to introducing you to your new cat! December 4, 2026, 5:33 pmLess",
+        "bio": "Augustus Gloop is a kitten born in September 2026. His adoption fee is $85. If you are interested in adopting a cat from HSPC, please complete our adoption application. Approved applicants will be contacted within 3 working days for an appointment. We operate by appointment only. Our online application can be found at: https://hspcwi.org/adopt/ All cats adopted through HSPC are spayed/neutered, microchipped, FeLV & FIV tested, and receive core vaccinations (younger kittens may not be fully vaccinated due to age). If you have any questions or concerns, please email the Cat Adoption Manager at adoption@hspcwi.org We look forward to introducing you to your new cat! December 4, 2026, 5:33 pm",
         "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1354267698",
         "url": "https://www.adoptapet.com/pet/50111679-plover-wisconsin-cat",
         "firstSeen": "2026-11-24T00:33:26.340Z"
@@ -3186,9 +3187,9 @@
         "name": "Wally (Hspc Lokey)",
         "species": "Dog",
         "breed": "Hound (Unknown Type)",
-        "age": "Senior",
+        "age": "",
         "gender": "Male",
-        "bio": "Wally, formerly known as Lokey, is back and ready to find a home! This guy is about 8 years old and weighs roughly 65 lbs. During his time away, we learned that he does not like to share his things. He has changed his preferences to being the only dog in the home. If he finds something valuable to him, he will resource guard, so his future adopters will need to be able to work with him on this. He will trade his treasure for a tasty treat! Other than this, he is a very friendly boy and craves attention. Due to his resource guarding, Wally will need to go to a home with no young children. Older teens may be fine. Overall, Wally just wants a bed to curl up in and a person to love on him. He is house trained and walks well on his leash. Wally is neutered, current on his vaccinations, micro chipped and is heart worm negative. His adoption fee is $100+tax. If you are interested in meeting Wally, please fill out an application at www.hspcwi.org/adopt! December 4, 2026, 5:33 pmLess",
+        "bio": "Wally (Hspc Lokey) is a Hound (Unknown Type) dog.",
         "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1353589178",
         "url": "https://www.adoptapet.com/pet/50085376-plover-hound-unknown-type-mix",
         "firstSeen": "2026-11-21T08:07:25.518Z"
@@ -3260,17 +3261,6 @@
         "firstSeen": "2026-12-01T03:29:55.035Z"
       },
       {
-        "name": "Paula",
-        "species": "Cat",
-        "breed": "Domestic Shorthair",
-        "age": "Kitten",
-        "gender": "Female",
-        "bio": "Paula is a kitten born in September 2026. Her adoption fee is $85. If you are interested in adopting a cat from HSPC, please complete our adoption application. Approved applicants will be contacted within 3 working days for an appointment. We operate by appointment only. Our online application can be found at: https://hspcwi.org/adopt/ All cats adopted through HSPC are spayed/neutered, microchipped, FeLV & FIV tested, and receive core vaccinations (younger kittens may not be fully vaccinated due to age). If you have any questions or concerns, please email the Cat Adoption Manager at adoption@hspcwi.org We look forward to introducing you to your new cat! December 4, 2026, 5:33 pmLess",
-        "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1353139709",
-        "url": "https://www.adoptapet.com/pet/50067410-plover-wisconsin-cat",
-        "firstSeen": "2026-11-19T21:09:08.132Z"
-      },
-      {
         "name": "Billy",
         "species": "Cat",
         "breed": "Domestic Shorthair",
@@ -3280,6 +3270,17 @@
         "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1348227322",
         "url": "https://www.adoptapet.com/pet/49833585-plover-wisconsin-cat",
         "firstSeen": "2026-10-31T06:48:49.276Z"
+      },
+      {
+        "name": "Mist",
+        "species": "Cat",
+        "breed": "Domestic Shorthair",
+        "age": "Kitten",
+        "gender": "Female",
+        "bio": "Mist is a kitten born in August 2026. Her adoption fee is $85. If you are interested in adopting a cat from HSPC, please complete our adoption application. Approved applicants will be contacted within 3 working days for an appointment. We operate by appointment only. Our online application can be found at: https://hspcwi.org/adopt/ All cats adopted through HSPC are spayed/neutered, microchipped, FeLV & FIV tested, and receive core vaccinations (younger kittens may not be fully vaccinated due to age). If you have any questions or concerns, please email the Cat Adoption Manager at adoption@hspcwi.org We look forward to introducing you to your new cat! December 4, 2026, 5:33 pmLess",
+        "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1350931153",
+        "url": "https://www.adoptapet.com/pet/49953396-plover-wisconsin-cat",
+        "firstSeen": "2026-11-11T07:37:17.957Z"
       },
       {
         "name": "Carbink",
@@ -3315,15 +3316,15 @@
         "firstSeen": "2026-10-27T18:31:48.891Z"
       },
       {
-        "name": "Mist",
+        "name": "Paula",
         "species": "Cat",
         "breed": "Domestic Shorthair",
         "age": "Kitten",
         "gender": "Female",
-        "bio": "Mist is a kitten born in August 2026. Her adoption fee is $85. If you are interested in adopting a cat from HSPC, please complete our adoption application. Approved applicants will be contacted within 3 working days for an appointment. We operate by appointment only. Our online application can be found at: https://hspcwi.org/adopt/ All cats adopted through HSPC are spayed/neutered, microchipped, FeLV & FIV tested, and receive core vaccinations (younger kittens may not be fully vaccinated due to age). If you have any questions or concerns, please email the Cat Adoption Manager at adoption@hspcwi.org We look forward to introducing you to your new cat! December 4, 2026, 5:33 pm",
-        "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1350931153",
-        "url": "https://www.adoptapet.com/pet/49953396-plover-wisconsin-cat",
-        "firstSeen": "2026-11-11T07:37:17.957Z"
+        "bio": "Paula is a kitten born in September 2026. Her adoption fee is $85. If you are interested in adopting a cat from HSPC, please complete our adoption application. Approved applicants will be contacted within 3 working days for an appointment. We operate by appointment only. Our online application can be found at: https://hspcwi.org/adopt/ All cats adopted through HSPC are spayed/neutered, microchipped, FeLV & FIV tested, and receive core vaccinations (younger kittens may not be fully vaccinated due to age). If you have any questions or concerns, please email the Cat Adoption Manager at adoption@hspcwi.org We look forward to introducing you to your new cat! December 4, 2026, 5:33 pm",
+        "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1353139709",
+        "url": "https://www.adoptapet.com/pet/50067410-plover-wisconsin-cat",
+        "firstSeen": "2026-11-19T21:09:08.132Z"
       },
       {
         "name": "Tortilla",
@@ -3485,9 +3486,9 @@
         "name": "Molly",
         "species": "Dog",
         "breed": "Plott Hound",
-        "age": "4 yrs 11 mos",
+        "age": "",
         "gender": "Female",
-        "bio": "Hello. My name is Molly. I am a female Plott Hound. I am around 4 years old. I am a little shy meeting new people. I get along with dogs. I am a little rambunctious. I love going for daily walks. I love cuddling up to someone and having my belly rubbed. Less",
+        "bio": "Molly is a Plott Hound dog.",
         "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1290007691",
         "url": "https://www.adoptapet.com/pet/47367116-medford-wisconsin-plott-hound",
         "firstSeen": "2026-07-19T18:54:42.206Z"
@@ -3509,7 +3510,7 @@
         "breed": "Domestic Shorthair",
         "age": "2 yrs 3 mos",
         "gender": "Female",
-        "bio": "Hello. My name is Emerald. I am avery friendly cat. I do have a bad front left leg. I use it for balance and stuff. The leg is getting better. Less",
+        "bio": "Hello. My name is Emerald. I am avery friendly cat. I do have a bad front left leg. I use it for balance and stuff. The leg is getting better.",
         "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1332534637",
         "url": "https://www.adoptapet.com/pet/49179651-medford-wisconsin-cat",
         "firstSeen": "2026-08-31T19:21:54.042Z"
@@ -3575,7 +3576,7 @@
         "breed": "Hound (Unknown Type)",
         "age": "6 yrs",
         "gender": "Male",
-        "bio": "Hello. My name is Moose. I am a hound mix. I am looking for a home to where I can retire and get my health back to normal. I was not treated well in my previous home. I am slowly growing my hair back. I am very shy trusting new people. Once I feel comfortable with a person, I will be a very loyal companion.",
+        "bio": "Hello. My name is Moose. I am a hound mix. I am looking for a home to where I can retire and get my health back to normal. I was not treated well in my previous home. I am slowly growing my hair back. I am very shy trusting new people. Once I feel comfortable with a person, I will be a very loyal companion. Less",
         "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1269987423",
         "url": "https://www.adoptapet.com/pet/46525122-medford-hound-unknown-type-mix",
         "firstSeen": "2026-09-11T05:43:43.759Z"
@@ -3586,7 +3587,7 @@
         "breed": "American Pit Bull Terrier",
         "age": "4 yrs 1 mo",
         "gender": "Female",
-        "bio": "Hello. My name is Athena. I am a bully breed. I am very shy around new people. I will need time to adjust to a new home and the people living there. Once I am comfortable, I love to cuddle and lay by you on the couch. Less",
+        "bio": "Hello. My name is Athena. I am a bully breed. I am very shy around new people. I will need time to adjust to a new home and the people living there. Once I am comfortable, I love to cuddle and lay by you on the couch.",
         "photo": "https://media.adoptapet.com/image/upload/c_auto,g_auto,w_400,ar_4:3,dpr_2/f_auto,q_auto/1343467761",
         "url": "https://www.adoptapet.com/pet/49636565-medford-wisconsin-american-pit-bull-terrier",
         "firstSeen": "2026-10-13T07:32:20.715Z"
@@ -3611,10 +3612,10 @@
     "https://www.adoptapet.com/pet/49979996-wausau-wisconsin-cat": "2026-11-12T20:37:35.745Z",
     "https://www.adoptapet.com/pet/49812136-wausau-wisconsin-cat": "2026-10-29T06:51:27.635Z",
     "https://www.adoptapet.com/pet/49659081-wausau-wisconsin-cat": "2026-10-15T05:42:57.785Z",
-    "https://www.adoptapet.com/pet/50120541-wausau-wisconsin-cat": "2026-11-24T22:53:21.370Z",
-    "https://www.adoptapet.com/pet/49788117-wausau-wisconsin-cat": "2026-10-27T06:05:53.056Z",
     "https://www.adoptapet.com/pet/50109102-wausau-wisconsin-cat": "2026-11-24T00:33:26.340Z",
+    "https://www.adoptapet.com/pet/49788117-wausau-wisconsin-cat": "2026-10-27T06:05:53.056Z",
     "https://www.adoptapet.com/pet/50111417-wausau-wisconsin-cat": "2026-11-24T00:33:26.340Z",
+    "https://www.adoptapet.com/pet/50120541-wausau-wisconsin-cat": "2026-11-24T22:53:21.370Z",
     "https://www.adoptapet.com/pet/50136792-wausau-wisconsin-cat": "2026-11-26T09:17:01.661Z",
     "https://www.adoptapet.com/pet/50144092-wausau-wisconsin-cat": "2026-11-27T21:47:13.460Z",
     "https://www.adoptapet.com/pet/50217555-wausau-wisconsin-american-pit-bull-terrier-mix": "2026-12-05T08:53:20.890Z",
@@ -3639,7 +3640,7 @@
     "https://www.adoptapet.com/pet/50022045-wausau-wisconsin-mixed-breed-medium-mix": "2026-11-16T07:46:55.213Z",
     "https://www.adoptapet.com/pet/50202038-wausau-wisconsin-cat": "2026-12-04T01:52:34.928Z",
     "https://www.adoptapet.com/pet/50202039-wausau-wisconsin-cat": "2026-12-04T01:52:34.928Z",
-    "https://www.adoptapet.com/pet/47463531-wausau-wisconsin-australian-cattle-dog-mix": "2026-11-20T08:14:37.120Z",
+    "https://www.adoptapet.com/pet/47463531-wausau-wisconsin-australian-cattle-dog-australian-shepherd-mix": "2026-11-20T08:14:37.120Z",
     "https://www.adoptapet.com/pet/49360594-wausau-wisconsin-cat": "2026-09-18T05:41:46.985Z",
     "https://www.adoptapet.com/pet/49811503-wausau-wisconsin-cat": "2026-10-29T06:51:27.635Z",
     "https://www.adoptapet.com/pet/49105537-wausau-wisconsin-cat": "2026-08-24T02:23:45.598Z",
@@ -3651,8 +3652,8 @@
     "https://www.adoptapet.com/pet/50166789-wausau-wisconsin-cat": "2026-12-01T03:29:55.035Z",
     "https://www.adoptapet.com/pet/50205975-wausau-wisconsin-chihuahua-rat-terrier-mix": "2026-12-04T21:20:42.852Z",
     "https://www.adoptapet.com/pet/50205976-wausau-wisconsin-german-shepherd-dog-labrador-retriever-mix": "2026-12-04T21:20:42.852Z",
-    "https://www.adoptapet.com/pet/49822295-wausau-wisconsin-boxer-mix": "2026-10-30T06:55:17.417Z",
     "https://www.adoptapet.com/pet/49750841-wausau-wisconsin-chihuahua-american-pit-bull-terrier-mix": "2026-10-23T17:40:15.193Z",
+    "https://www.adoptapet.com/pet/49822295-wausau-wisconsin-boxer-mix": "2026-10-30T06:55:17.417Z",
     "https://www.adoptapet.com/pet/49834500-wausau-wisconsin-american-eskimo-dog-mix": "2026-10-31T06:48:49.276Z",
     "https://www.adoptapet.com/pet/49447945-wausau-wisconsin-cat": "2026-09-26T05:58:56.751Z",
     "https://www.adoptapet.com/pet/49447947-wausau-wisconsin-cat": "2026-09-26T05:58:56.751Z",
@@ -3666,7 +3667,7 @@
     "https://www.adoptapet.com/pet/50147787-wausau-wisconsin-cat": "2026-11-28T08:45:28.751Z",
     "https://www.adoptapet.com/pet/49510178-wausau-wisconsin-cat": "2026-10-01T18:40:44.554Z",
     "https://www.adoptapet.com/pet/44254073-wausau-wisconsin-boxer-mix": "2026-09-04T16:42:31.716Z",
-    "https://www.adoptapet.com/pet/49398863-wausau-wisconsin-australian-cattle-dog-mix": "2026-09-22T17:30:12.519Z",
+    "https://www.adoptapet.com/pet/49398863-wausau-australian-cattle-dog-mix": "2026-09-22T17:30:12.519Z",
     "https://www.adoptapet.com/pet/50044682-wausau-wisconsin-cat": "2026-11-17T21:29:15.169Z",
     "https://www.adoptapet.com/pet/49952705-wausau-wisconsin-cat": "2026-11-11T07:37:17.957Z",
     "https://www.adoptapet.com/pet/49956989-wausau-wisconsin-cat": "2026-11-11T07:37:17.957Z",
@@ -3678,16 +3679,16 @@
     "https://www.adoptapet.com/pet/50213879-wausau-wisconsin-cat": "2026-12-05T08:53:20.890Z",
     "https://www.adoptapet.com/pet/50202040-wausau-wisconsin-cat": "2026-12-04T01:52:34.928Z",
     "https://www.adoptapet.com/pet/50083741-neillsville-wisconsin-border-collie-mix": "2026-11-21T08:07:25.518Z",
-    "https://www.adoptapet.com/pet/50203138-neillsville-wisconsin-mixed-breed-medium-mix": "2026-12-04T01:52:34.928Z",
     "https://www.adoptapet.com/pet/50203136-neillsville-wisconsin-rat-terrier": "2026-12-04T01:52:34.928Z",
-    "https://www.adoptapet.com/pet/50203140-neillsville-wisconsin-labrador-retriever-mixed-breed-medium-mix": "2026-12-04T01:52:34.928Z",
+    "https://www.adoptapet.com/pet/50203138-neillsville-wisconsin-mixed-breed-medium-mix": "2026-12-04T01:52:34.928Z",
     "https://www.adoptapet.com/pet/50178682-neillsville-wisconsin-labrador-retriever-mix": "2026-12-02T11:32:35.370Z",
+    "https://www.adoptapet.com/pet/50203140-neillsville-wisconsin-labrador-retriever-mixed-breed-medium-mix": "2026-12-04T01:52:34.928Z",
     "https://www.adoptapet.com/pet/49913257-neillsville-wisconsin-cattle-dog-mixed-breed-medium-mix": "2026-11-07T06:55:44.188Z",
     "https://www.adoptapet.com/pet/50203142-neillsville-wisconsin-australian-cattle-dog": "2026-12-04T01:52:34.928Z",
-    "https://www.adoptapet.com/pet/50094315-neillsville-wisconsin-coonhound-mix": "2026-11-22T07:52:48.082Z",
     "https://www.adoptapet.com/pet/50023716-neillsville-wisconsin-american-pit-bull-terrier": "2026-11-16T07:46:55.213Z",
-    "https://www.adoptapet.com/pet/50213550-neillsville-wisconsin-cat": "2026-12-04T21:20:42.852Z",
+    "https://www.adoptapet.com/pet/50094315-neillsville-wisconsin-coonhound-mix": "2026-11-22T07:52:48.082Z",
     "https://www.adoptapet.com/pet/50108795-neillsville-wisconsin-cat": "2026-11-24T00:33:26.340Z",
+    "https://www.adoptapet.com/pet/50213550-neillsville-wisconsin-cat": "2026-12-04T21:20:42.852Z",
     "https://www.adoptapet.com/pet/50047593-neillsville-wisconsin-cattle-dog-mixed-breed-medium-mix": "2026-11-18T08:20:31.729Z",
     "https://www.adoptapet.com/pet/50203139-neillsville-wisconsin-mixed-breed-medium-mix": "2026-12-04T01:52:34.928Z",
     "https://www.adoptapet.com/pet/50203144-neillsville-wisconsin-australian-cattle-dog": "2026-12-04T01:52:34.928Z",
@@ -3699,13 +3700,13 @@
     "https://www.adoptapet.com/pet/50047598-neillsville-wisconsin-border-collie-mixed-breed-medium-mix": "2026-11-18T08:20:31.729Z",
     "https://www.adoptapet.com/pet/50203141-neillsville-wisconsin-australian-cattle-dog": "2026-12-04T01:52:34.928Z",
     "https://www.adoptapet.com/pet/50203143-neillsville-wisconsin-australian-cattle-dog": "2026-12-04T01:52:34.928Z",
-    "https://www.adoptapet.com/pet/49381147-neillsville-wisconsin-rat-terrier-cattle-dog-mix": "2026-09-25T18:34:06.735Z",
+    "https://www.adoptapet.com/pet/49381147-neillsville-rat-terrier-mix": "2026-09-25T18:34:06.735Z",
     "https://www.adoptapet.com/pet/50030459-neillsville-wisconsin-cat": "2026-11-16T22:42:53.502Z",
-    "https://www.adoptapet.com/pet/50203137-neillsville-wisconsin-rat-terrier": "2026-12-04T01:52:34.928Z",
     "https://www.adoptapet.com/pet/50047597-neillsville-wisconsin-border-collie-mix": "2026-11-18T08:20:31.729Z",
+    "https://www.adoptapet.com/pet/50203137-neillsville-wisconsin-rat-terrier": "2026-12-04T01:52:34.928Z",
+    "https://www.adoptapet.com/pet/48979510-neillsville-wisconsin-terrier-unknown-type-small-australian-shepherd-mix": "2026-08-13T03:28:05.264Z",
     "https://www.adoptapet.com/pet/50135612-neillsville-wisconsin-terrier-unknown-type-small-australian-shepherd-mix": "2026-11-26T09:17:01.661Z",
-    "https://www.adoptapet.com/pet/49053121-neillsville-wisconsin-terrier-unknown-type-small-australian-shepherd-mix": "2026-09-01T06:08:45.634Z",
-    "https://www.adoptapet.com/pet/48979510-neillsville-wisconsin-terrier-unknown-type-small-mix": "2026-08-13T03:28:05.264Z",
+    "https://www.adoptapet.com/pet/49053121-neillsville-terrier-unknown-type-small-mix": "2026-09-01T06:08:45.634Z",
     "https://www.adoptapet.com/pet/50224527-neillsville-wisconsin-australian-cattle-dog": "2026-12-05T21:06:52.432Z",
     "https://www.adoptapet.com/pet/50167744-neillsville-wisconsin-cat": "2026-12-01T03:29:55.035Z",
     "https://www.adoptapet.com/pet/47360764-friendship-wisconsin-cat": "2026-06-13T05:23:34.271Z",
@@ -3721,8 +3722,8 @@
     "https://www.adoptapet.com/pet/50086680-friendship-wisconsin-poodle-standard-schnauzer-giant-mix": "2026-11-21T08:07:25.518Z",
     "https://www.adoptapet.com/pet/49554771-friendship-wisconsin-cat": "2026-10-06T07:22:41.546Z",
     "https://www.adoptapet.com/pet/50227462-friendship-wisconsin-beagle-mixed-breed-medium-mix": "2026-12-06T08:39:22.083Z",
-    "https://www.adoptapet.com/pet/50135820-friendship-wisconsin-mixed-breed-medium-mix": "2026-11-26T09:17:01.661Z",
-    "https://www.adoptapet.com/pet/49568628-merrill-cat": "2026-10-07T07:01:39.429Z",
+    "https://www.adoptapet.com/pet/50234348-friendship-wisconsin-mixed-breed-large-mix": "2026-12-06T21:03:18.552Z",
+    "https://www.adoptapet.com/pet/49568628-merrill-wisconsin-cat": "2026-10-07T07:01:39.429Z",
     "https://www.nlpac.com/q/pets/breckie": null,
     "https://www.nlpac.com/q/pets/cupcake": "2026-11-25T22:06:53.238Z",
     "https://www.nlpac.com/q/pets/dispatch": "2026-07-08T15:17:55.273Z",
@@ -3743,11 +3744,11 @@
     "https://www.nlpac.com/q/pets/tater-tot": "2026-11-25T22:06:53.238Z",
     "https://www.nlpac.com/q/pets/tonio1": null,
     "https://www.nlpac.com/q/pets/vader": "2026-06-24T15:31:46.482Z",
-    "https://www.adoptapet.com/pet/41494794-wausau-wisconsin-mixed-breed-medium": null,
-    "https://www.adoptapet.com/pet/48719152-wausau-wisconsin-poodle-standard-mix": "2026-07-19T04:23:20.212Z",
+    "https://www.adoptapet.com/pet/41494794-wausau-mixed-breed-medium-mix": "2026-06-17T06:20:15.925Z",
     "https://www.adoptapet.com/pet/42975074-wausau-wisconsin-shepherd-unknown-type-mix": null,
     "https://www.adoptapet.com/pet/49826464-wausau-wisconsin-mixed-breed-medium-mix": "2026-10-30T18:24:00.245Z",
     "https://www.adoptapet.com/pet/50003103-wausau-wisconsin-wheaten-terrier": "2026-11-14T07:28:37.589Z",
+    "https://www.adoptapet.com/pet/48719152-wausau-wisconsin-poodle-standard-mix": "2026-07-19T04:23:20.212Z",
     "https://www.adoptapet.com/pet/49171047-wausau-wisconsin-mixed-breed-medium-mix": "2026-08-30T17:11:00.617Z",
     "https://www.adoptapet.com/pet/43382729-wausau-wisconsin-hound-unknown-type": null,
     "https://www.adoptapet.com/pet/49715518-wausau-wisconsin-greyhound-mix": "2026-10-20T17:45:05.049Z",
@@ -3802,10 +3803,10 @@
     "https://www.adoptapet.com/pet/48928248-wisconsin-rapids-wisconsin-cat": "2026-08-07T03:52:26.020Z",
     "https://www.adoptapet.com/pet/49594116-wisconsin-rapids-wisconsin-cat": "2026-10-09T07:14:45.509Z",
     "https://www.adoptapet.com/pet/49831363-wisconsin-rapids-wisconsin-cat": "2026-10-31T06:48:49.276Z",
-    "https://www.adoptapet.com/pet/50109746-wisconsin-rapids-wisconsin-cat": "2026-11-24T00:33:26.340Z",
     "https://www.adoptapet.com/pet/50177079-wisconsin-rapids-wisconsin-cat": "2026-12-02T11:32:35.370Z",
-    "https://www.adoptapet.com/pet/49819828-wisconsin-rapids-wisconsin-cat": "2026-10-30T06:55:17.417Z",
+    "https://www.adoptapet.com/pet/50109746-wisconsin-rapids-wisconsin-cat": "2026-11-24T00:33:26.340Z",
     "https://www.adoptapet.com/pet/49768222-wisconsin-rapids-wisconsin-cat": "2026-10-25T05:49:53.808Z",
+    "https://www.adoptapet.com/pet/49819828-wisconsin-rapids-wisconsin-cat": "2026-10-30T06:55:17.417Z",
     "https://www.adoptapet.com/pet/50109753-wisconsin-rapids-wisconsin-cat": "2026-11-24T00:33:26.340Z",
     "https://www.adoptapet.com/pet/49911174-wisconsin-rapids-wisconsin-cat": "2026-11-07T06:55:44.188Z",
     "https://www.adoptapet.com/pet/49911170-wisconsin-rapids-wisconsin-cat": "2026-11-07T06:55:44.188Z",
@@ -3830,12 +3831,12 @@
     "https://www.adoptapet.com/pet/49774934-marshfield-wisconsin-cat": "2026-10-25T16:57:13.202Z",
     "https://www.adoptapet.com/pet/49693171-marshfield-wisconsin-cat": "2026-10-18T05:35:53.780Z",
     "https://www.adoptapet.com/pet/50140154-marshfield-wisconsin-cat": "2026-11-26T22:05:35.677Z",
-    "https://www.adoptapet.com/pet/43333709-marshfield-cat": "2026-12-03T15:34:13.131Z",
+    "https://www.adoptapet.com/pet/43333709-marshfield-wisconsin-cat": "2026-12-03T15:34:13.131Z",
     "https://www.adoptapet.com/pet/50209166-marshfield-wisconsin-cat": "2026-12-04T21:20:42.852Z",
     "https://www.adoptapet.com/pet/50222462-marshfield-wisconsin-cat": "2026-12-05T21:06:52.432Z",
     "https://www.adoptapet.com/pet/50223733-marshfield-wisconsin-cat": "2026-12-05T21:06:52.432Z",
     "https://www.adoptapet.com/pet/50055161-marshfield-wisconsin-cat": "2026-11-18T21:03:52.283Z",
-    "https://www.adoptapet.com/pet/46772931-marshfield-wisconsin-cat": "2026-11-21T19:54:46.293Z",
+    "https://www.adoptapet.com/pet/46772931-marshfield-cat": "2026-11-21T19:54:46.293Z",
     "https://www.adoptapet.com/pet/50106558-marshfield-wisconsin-cat": "2026-11-24T00:33:26.340Z",
     "https://www.adoptapet.com/pet/50055163-marshfield-wisconsin-cat": "2026-11-18T21:03:52.283Z",
     "https://www.adoptapet.com/pet/50129208-marshfield-wisconsin-cat": "2026-11-25T22:06:53.238Z",
@@ -3874,12 +3875,12 @@
     "https://www.adoptapet.com/pet/49709080-plover-wisconsin-cat": "2026-10-19T18:58:08.969Z",
     "https://www.adoptapet.com/pet/49589328-plover-wisconsin-cat": "2026-10-08T19:07:36.195Z",
     "https://www.adoptapet.com/pet/49402234-plover-wisconsin-cat": "2026-09-23T05:42:01.620Z",
-    "https://www.adoptapet.com/pet/49146592-plover-wisconsin-cat": "2026-08-28T12:36:27.432Z",
     "https://www.adoptapet.com/pet/50200836-plover-wisconsin-cat": "2026-12-04T01:52:34.928Z",
+    "https://www.adoptapet.com/pet/49036138-plover-wisconsin-cat": "2026-08-18T02:16:48.642Z",
     "https://www.adoptapet.com/pet/49330207-plover-wisconsin-cat": "2026-09-15T17:27:11.594Z",
     "https://www.adoptapet.com/pet/49279193-plover-wisconsin-cat": "2026-09-11T05:43:43.759Z",
-    "https://www.adoptapet.com/pet/49036138-plover-wisconsin-cat": "2026-08-18T02:16:48.642Z",
     "https://www.adoptapet.com/pet/49994211-plover-wisconsin-cat": "2026-11-13T20:17:13.797Z",
+    "https://www.adoptapet.com/pet/49146592-plover-wisconsin-cat": "2026-08-28T12:36:27.432Z",
     "https://www.adoptapet.com/pet/48790865-plover-cat": "2026-07-25T04:15:14.471Z",
     "https://www.adoptapet.com/pet/49709083-plover-wisconsin-cat": "2026-10-20T05:46:05.753Z",
     "https://www.adoptapet.com/pet/49709081-plover-wisconsin-cat": "2026-10-20T05:46:05.753Z",
@@ -3899,12 +3900,12 @@
     "https://www.adoptapet.com/pet/49939244-plover-wisconsin-cat": "2026-11-09T22:51:05.066Z",
     "https://www.adoptapet.com/pet/49939249-plover-wisconsin-cat": "2026-11-09T22:51:05.066Z",
     "https://www.adoptapet.com/pet/50168885-plover-wisconsin-cat": "2026-12-01T03:29:55.035Z",
-    "https://www.adoptapet.com/pet/50067410-plover-wisconsin-cat": "2026-11-19T21:09:08.132Z",
     "https://www.adoptapet.com/pet/49833585-plover-wisconsin-cat": "2026-10-31T06:48:49.276Z",
+    "https://www.adoptapet.com/pet/49953396-plover-wisconsin-cat": "2026-11-11T07:37:17.957Z",
     "https://www.adoptapet.com/pet/50168882-plover-wisconsin-cat": "2026-12-01T03:29:55.035Z",
     "https://www.adoptapet.com/pet/49871008-plover-wisconsin-cat": "2026-11-03T19:56:27.551Z",
     "https://www.adoptapet.com/pet/49792993-plover-wisconsin-cat": "2026-10-27T18:31:48.891Z",
-    "https://www.adoptapet.com/pet/49953396-plover-wisconsin-cat": "2026-11-11T07:37:17.957Z",
+    "https://www.adoptapet.com/pet/50067410-plover-wisconsin-cat": "2026-11-19T21:09:08.132Z",
     "https://www.adoptapet.com/pet/49951360-plover-wisconsin-boxer-mix": "2026-11-10T20:11:17.381Z",
     "https://www.adoptapet.com/pet/49939247-plover-wisconsin-cat": "2026-11-09T22:51:05.066Z",
     "https://www.adoptapet.com/pet/49709078-plover-wisconsin-cat": "2026-10-19T18:58:08.969Z",
@@ -3930,6 +3931,16 @@
     "https://www.adoptapet.com/pet/46525122-medford-hound-unknown-type-mix": "2026-09-11T05:43:43.759Z",
     "https://www.adoptapet.com/pet/49636565-medford-wisconsin-american-pit-bull-terrier": "2026-10-13T07:32:20.715Z",
     "https://www.adoptapet.com/pet/45715583-medford-plott-hound-mix": "2026-07-20T15:08:58.002Z",
+    "https://www.adoptapet.com/pet/47463531-wausau-wisconsin-australian-cattle-dog-mix": "2026-11-20T08:14:37.120Z",
+    "https://www.adoptapet.com/pet/49398863-wausau-wisconsin-australian-cattle-dog-mix": "2026-09-22T17:30:12.519Z",
+    "https://www.adoptapet.com/pet/49381147-neillsville-wisconsin-rat-terrier-cattle-dog-mix": "2026-09-25T18:34:06.735Z",
+    "https://www.adoptapet.com/pet/49053121-neillsville-wisconsin-terrier-unknown-type-small-australian-shepherd-mix": "2026-09-01T06:08:45.634Z",
+    "https://www.adoptapet.com/pet/48979510-neillsville-wisconsin-terrier-unknown-type-small-mix": "2026-08-13T03:28:05.264Z",
+    "https://www.adoptapet.com/pet/50135820-friendship-wisconsin-mixed-breed-medium-mix": "2026-11-26T09:17:01.661Z",
+    "https://www.adoptapet.com/pet/49568628-merrill-cat": "2026-10-07T07:01:39.429Z",
+    "https://www.adoptapet.com/pet/41494794-wausau-wisconsin-mixed-breed-medium": null,
+    "https://www.adoptapet.com/pet/43333709-marshfield-cat": "2026-12-03T15:34:13.131Z",
+    "https://www.adoptapet.com/pet/46772931-marshfield-wisconsin-cat": "2026-11-21T19:54:46.293Z",
     "https://www.adoptapet.com/pet/37201046-wausau-cat": "2026-10-02T06:50:28.912Z",
     "https://www.adoptapet.com/pet/50083741-neillsville-wisconsin-border-collie-mixed-breed-medium-mix": "2026-11-21T08:07:25.518Z",
     "https://www.adoptapet.com/pet/50178676-neillsville-wisconsin-labrador-retriever-mix": "2026-12-02T11:32:35.370Z",
@@ -3945,7 +3956,6 @@
     "https://www.adoptapet.com/pet/50085376-plover-wisconsin-hound-unknown-type-mix": "2026-11-21T08:07:25.518Z",
     "https://www.adoptapet.com/pet/49155800-medford-cat": "2026-08-28T22:52:00.499Z",
     "https://www.adoptapet.com/pet/49375508-medford-wisconsin-cat": "2026-09-19T16:12:23.469Z",
-    "https://www.adoptapet.com/pet/49398863-wausau-australian-cattle-dog-mix": "2026-09-22T17:30:12.519Z",
     "https://www.adoptapet.com/pet/47360764-friendship-cat": null,
     "https://www.adoptapet.com/pet/50167152-friendship-wisconsin-poodle-miniature-mix": "2026-12-01T03:29:55.035Z",
     "https://www.adoptapet.com/pet/50135816-friendship-wisconsin-mixed-breed-medium-mix": "2026-11-26T09:17:01.661Z",
@@ -3955,12 +3965,10 @@
     "https://www.adoptapet.com/pet/50135819-friendship-wisconsin-mixed-breed-medium-mix": "2026-11-26T09:17:01.661Z",
     "https://www.adoptapet.com/pet/50135817-friendship-wisconsin-mixed-breed-medium-mix": "2026-11-26T09:17:01.661Z",
     "https://www.adoptapet.com/pet/50087287-friendship-wisconsin-australian-shepherd-mixed-breed-medium-mix": "2026-11-21T08:07:25.518Z",
-    "https://www.adoptapet.com/pet/49568628-merrill-wisconsin-cat": "2026-10-07T07:01:39.429Z",
     "https://www.adoptapet.com/pet/42856670-wausau-wisconsin-shih-tzu-bichon-frise-mix": null,
     "https://www.adoptapet.com/pet/47161140-wisconsin-rapids-wisconsin-boxer-mix": "2026-08-27T11:02:57.234Z",
     "https://www.adoptapet.com/pet/48141944-wisconsin-rapids-mixed-breed-medium-mix": "2026-10-04T06:41:26.012Z",
     "https://www.adoptapet.com/pet/38667240-marshfield-wisconsin-cat": "2026-11-25T22:06:53.238Z",
-    "https://www.adoptapet.com/pet/46772931-marshfield-cat": "2026-11-21T19:54:46.293Z",
     "https://www.adoptapet.com/pet/48229155-plover-wisconsin-cat": "2026-07-19T18:54:42.206Z",
     "https://www.adoptapet.com/pet/50205975-wausau-wisconsin-chihuahua-mix": "2026-12-04T21:20:42.852Z",
     "https://www.adoptapet.com/pet/50205976-wausau-wisconsin-german-shepherd-dog-mix": "2026-12-04T21:20:42.852Z",
@@ -3975,7 +3983,6 @@
     "https://www.adoptapet.com/pet/49155799-medford-cat": "2026-08-28T22:52:00.499Z",
     "https://www.adoptapet.com/pet/50109104-wausau-wisconsin-cat": "2026-11-24T00:33:26.340Z",
     "https://www.adoptapet.com/pet/49888681-wausau-wisconsin-cat": "2026-11-05T07:48:12.638Z",
-    "https://www.adoptapet.com/pet/47463531-wausau-wisconsin-australian-cattle-dog-australian-shepherd-mix": "2026-11-20T08:14:37.120Z",
     "https://www.adoptapet.com/pet/50109101-wausau-wisconsin-cat": "2026-11-24T00:33:26.340Z",
     "https://www.adoptapet.com/pet/50134561-wausau-wisconsin-cat": "2026-11-26T09:17:01.661Z",
     "https://www.adoptapet.com/pet/50134562-wausau-wisconsin-cat": "2026-11-26T09:17:01.661Z",
@@ -3988,15 +3995,11 @@
     "https://www.adoptapet.com/pet/50047595-neillsville-wisconsin-border-collie-mixed-breed-medium-mix": "2026-11-18T08:20:31.729Z",
     "https://www.adoptapet.com/pet/49913257-neillsville-wisconsin-cattle-dog-mix": "2026-11-07T06:55:44.188Z",
     "https://www.adoptapet.com/pet/50110449-neillsville-wisconsin-rat-terrier-border-collie-mix": "2026-11-24T00:33:26.340Z",
-    "https://www.adoptapet.com/pet/48979510-neillsville-wisconsin-terrier-unknown-type-small-australian-shepherd-mix": "2026-08-13T03:28:05.264Z",
-    "https://www.adoptapet.com/pet/49053121-neillsville-terrier-unknown-type-small-mix": "2026-09-01T06:08:45.634Z",
     "https://www.adoptapet.com/pet/50087286-friendship-wisconsin-shepherd-unknown-type-mix": "2026-11-21T08:07:25.518Z",
     "https://www.adoptapet.com/pet/49812397-friendship-wisconsin-chihuahua-mix": "2026-10-29T06:51:27.635Z",
-    "https://www.adoptapet.com/pet/41494794-wausau-mixed-breed-medium-mix": "2026-06-17T06:20:15.925Z",
     "https://www.adoptapet.com/pet/42856669-wausau-wisconsin-shih-tzu-bichon-frise-mix": null,
     "https://www.adoptapet.com/pet/50092249-wisconsin-rapids-wisconsin-labrador-retriever-mix": "2026-11-22T07:52:48.082Z",
     "https://www.adoptapet.com/pet/49911169-wisconsin-rapids-wisconsin-cat": "2026-11-07T06:55:44.188Z",
-    "https://www.adoptapet.com/pet/43333709-marshfield-wisconsin-cat": "2026-12-03T15:34:13.131Z",
     "https://www.adoptapet.com/pet/50139786-marshfield-wisconsin-labrador-retriever-mix": "2026-11-26T22:05:35.677Z",
     "https://www.adoptapet.com/pet/43510261-medford-black-and-tan-coonhound-mix": "2026-07-23T04:18:22.720Z",
     "https://www.adoptapet.com/pet/46525122-medford-wisconsin-hound-unknown-type": "2026-07-19T18:54:42.206Z",
@@ -4026,7 +4029,6 @@
     "https://www.adoptapet.com/pet/50030458-neillsville-wisconsin-cat": "2026-11-16T22:42:53.502Z",
     "https://www.adoptapet.com/pet/50155196-neillsville-wisconsin-cattle-dog-mix": "2026-11-29T08:28:32.896Z",
     "https://www.adoptapet.com/pet/50083742-neillsville-wisconsin-border-collie-mixed-breed-medium-mix": "2026-11-21T08:07:25.518Z",
-    "https://www.adoptapet.com/pet/49381147-neillsville-rat-terrier-mix": "2026-09-25T18:34:06.735Z",
     "https://www.adoptapet.com/pet/49565915-friendship-wisconsin-cat": "2026-10-07T07:01:39.429Z",
     "https://www.adoptapet.com/pet/50087286-friendship-wisconsin-shepherd-unknown-type-mixed-breed-medium-mix": "2026-11-21T08:07:25.518Z",
     "https://www.adoptapet.com/pet/50086680-friendship-wisconsin-poodle-standard-mix": "2026-11-21T08:07:25.518Z",
