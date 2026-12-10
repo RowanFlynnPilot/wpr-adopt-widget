@@ -188,6 +188,9 @@ body{font-family:'Source Sans 3',-apple-system,sans-serif;background:var(--warm-
   align-items:flex-start;
 }
 .in-iframe .pet-modal{margin:0 auto}
+/* Framed on a host page: the host's sticky ad sits over the bottom of the
+   reader's screen, so leave room to scroll the last button clear of it. */
+.framed .pet-modal-overlay{padding-bottom:120px}
 @keyframes modalFadeIn{from{opacity:0}to{opacity:1}}
 .pet-modal{
   background:var(--card-bg);border-radius:14px;max-width:460px;width:100%;
@@ -219,6 +222,9 @@ body{font-family:'Source Sans 3',-apple-system,sans-serif;background:var(--warm-
 .pet-modal-hours{font-size:.75rem;color:var(--slate-light);margin-bottom:6px;display:flex;align-items:center;gap:5px}
 .pet-modal-address{font-size:.75rem;color:var(--slate-light);margin-bottom:14px}
 .pet-modal-actions{display:flex;flex-direction:column;gap:8px}
+/* The main button sits high in the pop-up, where no sticky ad reaches. */
+.pet-modal-primary{margin-bottom:14px}
+.pet-modal-primary .pet-modal-btn{display:flex;width:100%}
 .pet-modal-email-row{display:flex;gap:8px}
 .pet-modal-email-row .pet-modal-btn{flex:1}
 .pet-modal-btn{
@@ -493,6 +499,7 @@ body{font-family:'Source Sans 3',-apple-system,sans-serif;background:var(--warm-
       <div class="pet-modal-name" id="petModalName"></div>
       <div class="pet-modal-breed" id="petModalBreed"></div>
       <div class="pet-modal-tags" id="petModalTags"></div>
+      <div class="pet-modal-primary" id="petModalPrimary"></div>
       <div class="pet-modal-bio" id="petModalBio"></div>
       <div class="pet-modal-shelter" id="petModalShelter"></div>
       <div class="pet-modal-hours" id="petModalHours"></div>
@@ -1087,11 +1094,12 @@ function openPetModal(pid,opts){
       <a class="pet-modal-btn gmail" href="${gmailUrl}" target="_blank" rel="noopener" onclick="event.stopPropagation()">📧 Gmail</a>
     </div>`:''}
     <a class="pet-modal-btn directions" href="${mapsUrl}" target="_blank" rel="noopener" onclick="event.stopPropagation()">📍 Get Directions</a>
-    <a class="pet-modal-btn adopt" href="${esc(p.url)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">View Adoption Page →</a>
   `;
+  const primaryEl=document.getElementById('petModalPrimary');
+  primaryEl.innerHTML=`<a class="pet-modal-btn adopt" href="${esc(p.url)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">View Adoption Page →</a>`;
 
   trackEvent('pet_modal_open',{pet_name:p.name,shelter:entry.shelterKey,species:p.species});
-  const adoptBtn=actionsEl.querySelector('.pet-modal-btn.adopt');
+  const adoptBtn=primaryEl.querySelector('.pet-modal-btn.adopt');
   if(adoptBtn)adoptBtn.addEventListener('click',()=>trackEvent('adoption_click',{pet_name:p.name,shelter:entry.shelterKey,species:p.species}));
 
   const overlay=document.getElementById('petModal');
@@ -1102,6 +1110,7 @@ function openPetModal(pid,opts){
   if(closeBtn)closeBtn.focus();
   const parentScrolls=parentHandlesScrolling();
   document.documentElement.classList.toggle('in-iframe',parentScrolls);
+  document.documentElement.classList.toggle('framed',window.parent!==window);
   if(parentScrolls){
     // Full-height iframe: ask the parent where its viewport is so the modal
     // lands where the reader is actually looking.
