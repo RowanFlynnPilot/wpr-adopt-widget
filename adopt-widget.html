@@ -929,7 +929,10 @@ searchClear.addEventListener('click',()=>{
 
 render();
 // Fetch live data in background — will re-render when ready
-loadLiveData().then(openFromHash);
+// Declared before the first openFromHash() below: a #pet/ link on load opens a
+// modal straight away, and a `let` further down would not exist yet.
+let _modalOpener=null;
+loadLiveData().then(function(){openFromHash();openHandoff()});
 
 // ═══ DEEP LINKING ═══
 // On load and on hashchange, if URL has #pet/<id>, open that pet's modal.
@@ -940,6 +943,38 @@ function openFromHash(){
 window.addEventListener('hashchange',openFromHash);
 // Also try once immediately in case data was already rendered from fallback
 openFromHash();
+
+// ═══ HAND-OFF FROM THE PET CONTEST ═══
+// The contest's "Adopt a pet" card links to WPR's adoption page, whose plain
+// iframe cannot tell this page which pet was tapped. The contest (same origin,
+// and on wausaupilotandreview.com the same storage partition) leaves the id
+// in localStorage for two minutes and answers on a BroadcastChannel; either
+// one opens that pet here. Nothing found: the page opens as it always has.
+let _handoff=null;
+function validPetId(id){return typeof id==='string'&&/^aap-\d{1,12}$/.test(id)}
+function openHandoff(){
+  if(!_handoff||!_petStore[_handoff])return;
+  if((location.hash||'').startsWith('#pet/'))return;
+  if(document.getElementById('petModal').classList.contains('open'))return;
+  const id=_handoff;_handoff=null;
+  openPetModal(id);
+}
+try{
+  const raw=localStorage.getItem('wpr-adopt-open');
+  if(raw){
+    localStorage.removeItem('wpr-adopt-open');
+    const v=JSON.parse(raw);
+    if(v&&validPetId(v.id)&&Date.now()-Number(v.at)<120000)_handoff=v.id;
+  }
+}catch(_){/* storage blocked: the channel below may still answer */}
+try{
+  const bc=new BroadcastChannel('wpr-adopt');
+  bc.onmessage=function(e){
+    if(e.data&&e.data.type==='open'&&validPetId(e.data.id)){_handoff=e.data.id;openHandoff()}
+  };
+  if(!_handoff)bc.postMessage({type:'ready'});
+}catch(_){/* no BroadcastChannel */}
+openHandoff();
 
 // ═══ SHARE FUNCTIONS ═══
 function toggleShare(id){
@@ -1077,7 +1112,7 @@ function openPetModal(pid,opts){
   setTimeout(reportHeight,50);
 }
 
-let _modalOpener=null;
+
 function closePetModal(){
   document.getElementById('petModal').classList.remove('open');
   if(_modalOpener&&document.contains(_modalOpener)){try{_modalOpener.focus()}catch(_){}}
